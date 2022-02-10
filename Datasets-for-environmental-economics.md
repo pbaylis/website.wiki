@@ -8,12 +8,8 @@ TODOs
 - Add relevant datasets from "Sources of data" below.
 - Identify gaps and new datasets.
 - Add 1-2 sentence descriptions of data sources. Descriptions should briefly clarify scope (location and time period), observational unit, and types of variables included.
-- (Later) Find a better platform than this wiki. Ideally it would be fully foldable, with the following format: Category (e.g., weather) > Dataset name > Dataset description and access information. 
-
-
-
-
-
+- (Later) Find a better platform than this wiki. Ideally it would be fully foldable, with the following format: Category (e.g., weather) > Dataset name > Dataset description and access information. Tags would be a bonus.
+- Convert information to a usable database format.
 
 ## Sources to draw from
 
