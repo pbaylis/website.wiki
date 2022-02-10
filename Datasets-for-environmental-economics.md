@@ -1,9 +1,18 @@
-This wiki page contains a list of datasets that may be useful for empirical research on environmental and social topics. 
+This wiki page contains a list of datasets that may be useful for environmental economics and other related fields.
+
+SCOPE: This scope of this page is limited to publicly available data sources thatare likely to be useful for empirical social science research on environmental topics. Of course, a nearly infinite number of datasets could fall into this category. Panel datasets with variation at the subnational (e.g., state/province/county/city/household/individual) level and over time are of particular interest. As are gridded datasets since they can easily be converted to match the desired subnational unit. Datasets on environmental conditions like weather, pollution, natural disasters, topography, and so on will likely be a large part of the search, but economic and social data that either affects or is affected by environmental conditions like population, income, risk-taking, and so on are also of interest.
 
 TODOs
-- Find a better platform than this wiki. Ideally it would be fully foldable, with sections and data sources. Basically a big, public workflowy.
-- Reorganize.
-- Add descriptions of data sources.
+
+- Add 1-2 sentence descriptions of data sources. Descriptions should briefly clarify scope (location and time period), observational unit, and types of variables included.
+- Add relevant datasets from "Sources of data" below.
+- Identify gaps and new datasets.
+- Find a better platform than this wiki. Ideally it would be fully foldable, with the following format: Category (e.g., weather) > Dataset name > Dataset description and access information. 
+
+
+
+
+
 
 ## Sources to draw from
 
@@ -11,15 +20,15 @@ TODOs
 - https://www.epa.gov/environmental-economics/environmental-economic-resources
 - https://earthdata.nasa.gov/learn/pathfinders/covid-19/environmental-impacts
 - https://edg.epa.gov/metadata/catalog/main/home.page
+- Yale [75 Sources of Economic Data](https://library.law.yale.edu/news/75-sources-economic-data-statistics-reports-and-commentary) (USA)
 
 ## Data Catalogs
 
 - [Google Dataset Search](https://datasetsearch.research.google.com/)
 - [Open datasets for Machine Learning](https://medium.com/datadriveninvestor/the-50-best-public-datasets-for-machine-learning-d80e9f030279)
-- Yale [75 Sources of Economic Data](https://library.law.yale.edu/news/75-sources-economic-data-statistics-reports-and-commentary) (USA)
-- Plamen Nikolov's [Useful Datasets for Development Economics Research](https://users.nber.org/~nikolovp/studentresources/datasets.pdf)
 - [UToronto Education Data List](https://guides.library.utoronto.ca/edu-data/edu-data-canadian)
 - [JPal US Data](https://www.povertyactionlab.org/admindatacatalog)
+- Plamen Nikolov's [Useful Datasets for Development Economics Research](https://users.nber.org/~nikolovp/studentresources/datasets.pdf)
 - [Data in Economic History (Giuliano and Matranga 2020)](https://www.nber.org/system/files/working_papers/w27967/w27967.pdf)
 
 ## Household survey
