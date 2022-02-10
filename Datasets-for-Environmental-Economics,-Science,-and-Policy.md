@@ -1,5 +1,12 @@
 Here you'll find a list of data sources that you may find useful in doing empirical work, with some additional focus on environmental sources. Feel free to add useful sources as you find them.
 
+## Sources to draw from
+
+- https://gis.ucar.edu/data/socioeconomic
+- https://www.epa.gov/environmental-economics/environmental-economic-resources
+- https://earthdata.nasa.gov/learn/pathfinders/covid-19/environmental-impacts
+- https://edg.epa.gov/metadata/catalog/main/home.page
+
 ## General
 
 - [Google Dataset Search](https://datasetsearch.research.google.com/)
