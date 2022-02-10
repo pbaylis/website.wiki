@@ -1,4 +1,4 @@
-Here you'll find a list of data sources that you may find useful in doing empirical work, with some additional focus on environmental sources. Feel free to add useful sources as you find them.
+This wiki page contains a list of datasets that may be useful for empirical research on environmental and social topics. 
 
 ## Sources to draw from
 
