@@ -18,6 +18,7 @@ TODOs
 - https://earthdata.nasa.gov/learn/pathfinders/covid-19/environmental-impacts
 - https://edg.epa.gov/metadata/catalog/main/home.page
 - Yale [75 Sources of Economic Data](https://library.law.yale.edu/news/75-sources-economic-data-statistics-reports-and-commentary) (USA)
+- https://dataforgood.facebook.com/
 
 ## Data Catalogs
 
@@ -122,6 +123,7 @@ This database includes a range of economic data for the US, including GDP, emplo
 - The Commodity Flow Survey (CFS), undertaken through a partnership between the Census Bureau and the Bureau of Transportation Statistics (BTS) is conducted every 5 years  as part of the Economic Census. The CFS produces data on the movement of goods in the United States. It provides information on commodities shipped, their value, weight, and mode of transportation, as well as the origin and destination of shipments of commodities from manufacturing, mining, wholesale, and selected retail and services establishments.
 - [**United Nations: COMTRADE**](http://comtrade.un.org/)
 This data is maintained by the United Nations and consists of reported bilateral trade data (annually and monthly) for commodities (using HS codes). This data is publicly available when accessing a limited number of records. A subscription allows bulk downloads and access to a derived data product produced by CEPII, the [**BACI**](http://www.cepii.fr/cepii/en/bdd_modele/presentation.asp?id=1) trade data.
+- https://dataforgood.facebook.com/dfg/tools/high-resolution-population-density-maps
 
 ## Political
 
