@@ -1,7 +1,9 @@
 This wiki page contains a list of datasets that may be useful for empirical research on environmental and social topics. 
 
-TODO: Reorganize.
-TODO: Find a better platform than this wiki. Ideally it would be fully foldable, with sections and data sources. Basically a big, public workflowy.
+TODOs
+- Find a better platform than this wiki. Ideally it would be fully foldable, with sections and data sources. Basically a big, public workflowy.
+- Reorganize.
+- Add descriptions of data sources.
 
 ## Sources to draw from
 
