@@ -75,6 +75,7 @@ The National Oceanic and Atmospheric Administration (NOAA) maintains US fisherie
   - Princeton [gridded weather data](http://hydrology.princeton.edu/data.pgf.php) (1948-2008)
   - [Berkeley Earth weather data](http://berkeleyearth.org/data/)
   - [WorldClim](https://www.worldclim.org/): Global climate layers (gridded climate data) with a spatial resolution of about 1 km.
+  - [Pangeo weather and climate data](https://mldata.pangeo.io/#): A mix of processed and raw files, includes historical (gridded) data and projections.
 - Pollution
   - Air pollution
     - BC [Air Quality Data](https://www2.gov.bc.ca/gov/content/environment/air-land-water/air/air-quality/current-air-quality-data)
