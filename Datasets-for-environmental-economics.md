@@ -20,7 +20,7 @@ TODOs
 - Yale [75 Sources of Economic Data](https://library.law.yale.edu/news/75-sources-economic-data-statistics-reports-and-commentary) (USA)
 - https://dataforgood.facebook.com/
 - [**OECD Statistics**](https://stats.oecd.org/)
-- [**Our World in Data**] (https://ourworldindata.org/)
+- [**Our World in Data**](https://ourworldindata.org/)
 
 ## Data Catalogs
 
