@@ -67,7 +67,7 @@ This data system contains the food availability data through 2015, the loss-adju
 This database estimates marine extractions for each country from 1950–present. The data can be disaggregated by industrial, artisanal, recreational, or subsistence sectors, by taxon, and by reported vs. unreported.
 - [**NOAA Commercial Fisheries Statistics**](https://www.st.nmfs.noaa.gov/commercial-fisheries/)
 The National Oceanic and Atmospheric Administration (NOAA) maintains US fisheries landings and trade statistics. Additional US trade data is available through the [**US Census data portal**](https://www.census.gov/foreign-trade/index.html).
-- [**UN Food and Agriculture: Fisheries and Aquaculture**] (https://www.fao.org/fishery/en/statistics/collections)
+- [**UN Food and Agriculture: Fisheries and Aquaculture**](https://www.fao.org/fishery/en/statistics/collections)
 
 ## Environment
 
