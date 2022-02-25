@@ -19,16 +19,17 @@ TODOs
 - https://edg.epa.gov/metadata/catalog/main/home.page
 - Yale [75 Sources of Economic Data](https://library.law.yale.edu/news/75-sources-economic-data-statistics-reports-and-commentary) (USA)
 - https://dataforgood.facebook.com/
-- OECD Statistics https://stats.oecd.org/
+- [**OECD Statistics**](https://stats.oecd.org/)
+- [**Our World in Data**] (https://ourworldindata.org/)
 
 ## Data Catalogs
 
-- [Google Dataset Search](https://datasetsearch.research.google.com/)
-- [Open datasets for Machine Learning](https://medium.com/datadriveninvestor/the-50-best-public-datasets-for-machine-learning-d80e9f030279)
-- [UToronto Education Data List](https://guides.library.utoronto.ca/edu-data/edu-data-canadian)
-- [JPal US Data](https://www.povertyactionlab.org/admindatacatalog)
-- Plamen Nikolov's [Useful Datasets for Development Economics Research](https://users.nber.org/~nikolovp/studentresources/datasets.pdf)
-- [Data in Economic History (Giuliano and Matranga 2020)](https://www.nber.org/system/files/working_papers/w27967/w27967.pdf)
+- [**Google Dataset Search**](https://datasetsearch.research.google.com/)
+- [**Open datasets for Machine Learning**](https://medium.com/datadriveninvestor/the-50-best-public-datasets-for-machine-learning-d80e9f030279)
+- [**UToronto Education Data List**](https://guides.library.utoronto.ca/edu-data/edu-data-canadian)
+- [**JPal US Data**](https://www.povertyactionlab.org/admindatacatalog)
+- Plamen Nikolov's [**Useful Datasets for Development Economics Research**](https://users.nber.org/~nikolovp/studentresources/datasets.pdf)
+- [**Data in Economic History (Giuliano and Matranga 2020)**](https://www.nber.org/system/files/working_papers/w27967/w27967.pdf)
 
 ## Household survey
 
@@ -36,14 +37,14 @@ TODOs
 This database consists of national living standards and health surveys, including access to the surveys used.
 - [**USAID: Demographic and Health Surveys (DHS)**](http://dhsprogram.com/Data/)
 This is a database of survey data by country. The surveys are based on a set of model questionnaires, but are modified for each country and therefore are not identical. A description of this data is available [**here**](https://academic.oup.com/ije/article/41/6/1602/747345)
-- [IHSN Household Survey Data](http://catalog.ihsn.org/index.php/catalog#_r=1579063770420&collection=&country=&dtype=&from=1890&page=1&ps=&sid=&sk=Climate&sort_by=rank&sort_order=desc&to=2019&topic=&view=s)
-- [SHRUG (compilation of India datasets)](http://www.dartmouth.edu/~novosad/data.html)
+- [**IHSN Household Survey Data**](http://catalog.ihsn.org/index.php/catalog#_r=1579063770420&collection=&country=&dtype=&from=1890&page=1&ps=&sid=&sk=Climate&sort_by=rank&sort_order=desc&to=2019&topic=&view=s)
+- [**SHRUG (compilation of India datasets)**](http://www.dartmouth.edu/~novosad/data.html)
 
 ## Agriculture
 
-- [International Fertilizer Association Fertilizer Use by Crop](https://www.fertilizer.org/En/Statistics/Agriculture_Committee_Databases.aspx): This data set contains fertilizer use by crop in the main fertilizer-consuming countries. The data covers 27 countries and the EU-27, which accounts for 94% of global fertilizer consumption.
-- [FAO CropWat](http://www.fao.org/land-water/databases-and-software/cropwat/en/): This computer program enables the calculation of crop water requirements and irrigation requirements based on soil, climate and crop data. 
-- [Water Footprint Network Water Footprint Statistics](http://waterfootprint.org/en/resources/waterstat/): This data set contains estimates for green, blue and grey water footprints of crops, derived crop products, biofuels, livestock products, and industrial products. All data are available at national and sub-national level.
+- [**International Fertilizer Association Fertilizer Use by Crop**](https://www.fertilizer.org/En/Statistics/Agriculture_Committee_Databases.aspx): This data set contains fertilizer use by crop in the main fertilizer-consuming countries. The data covers 27 countries and the EU-27, which accounts for 94% of global fertilizer consumption.
+- [**FAO CropWat**](http://www.fao.org/land-water/databases-and-software/cropwat/en/): This computer program enables the calculation of crop water requirements and irrigation requirements based on soil, climate and crop data. 
+- [**Water Footprint Network Water Footprint Statistics**](http://waterfootprint.org/en/resources/waterstat/): This data set contains estimates for green, blue and grey water footprints of crops, derived crop products, biofuels, livestock products, and industrial products. All data are available at national and sub-national level.
 - [**United States Department of Agriculture Economic Research Service: Commodity and Food Elasticities**](http://www.ers.usda.gov/data-products/commodity-and-food-elasticities/demand-elasticities-from-literature.aspx)
 This database consists of information and estimates on price and income elasticities for agricultural products. Most of the demand elasticities in this data product are from academic and government research conducted in the United States on consumer demand, as published in working papers, dissertations, and peer-reviewed journals and as presented at professional conferences in the United States. The most fully covered countries are the United States and China, and the greatest number of demand studies are for vegetables, fruits, and grocery products such as coffee and ketchup.
 - [**Food and Agriculture Organization (FAO): FAOSTAT**](http://faostat3.fao.org/home/E)
@@ -66,6 +67,7 @@ This data system contains the food availability data through 2015, the loss-adju
 This database estimates marine extractions for each country from 1950–present. The data can be disaggregated by industrial, artisanal, recreational, or subsistence sectors, by taxon, and by reported vs. unreported.
 - [**NOAA Commercial Fisheries Statistics**](https://www.st.nmfs.noaa.gov/commercial-fisheries/)
 The National Oceanic and Atmospheric Administration (NOAA) maintains US fisheries landings and trade statistics. Additional US trade data is available through the [**US Census data portal**](https://www.census.gov/foreign-trade/index.html).
+- [**UN Food and Agriculture: Fisheries and Aquaculture**] (https://www.fao.org/fishery/en/statistics/collections)
 
 ## Environment
 
@@ -101,8 +103,8 @@ The National Oceanic and Atmospheric Administration (NOAA) maintains US fisherie
 
 ## Health
 
-- [StatCan Health Data](https://www.canada.ca/en/services/health/data.html)
-- [US HealthData.gov](https://healthdata.gov/)
+- [**StatCan Health Data**](https://www.canada.ca/en/services/health/data.html)
+- [**US HealthData.gov**](https://healthdata.gov/)
 - [**Institute for Health Metrics and Evaluation (IHME): Global Health Data Exchange (GHDx)**](http://ghdx.healthdata.org/)
 This data set provides estimates for health and demographic data using Bayesian models which are informed by a range of researcher, government, and NGO data. The estimates include uncertainty and the code generating the estimates is available. Among other estimates, the database contains estimates of deaths by cause (including protein-energy malnutrition, iodine deficiency, iron-deficiency anemia, and other nutritional deficiencies). There is good documentation for the estimates, but one must be careful to know what data went into the models so as not to test an effect when non-independent data were used in the estimate. The article describing the data includes a supplementary file detailing the estimation methods and can be found [**here**](https://www.sciencedirect.com/science/article/pii/S0140673614616822?via%3Dihub).
 - [**The World Bank: Subnational Malnutrition**](http://databank.worldbank.org/data/reports.aspx?source=subnational-malnutrition-database)
@@ -112,18 +114,18 @@ The WHO Mortality Database is a compilation of mortality data by age, sex and ca
 
 ## Agriculture
 
-- [Crop layers](https://nasaharvest.org/news/twenty-years-historical-us-midwestern-corn-and-soybean-information-mapped-using-satellite-data)
+- [**Crop layers**](https://nasaharvest.org/news/twenty-years-historical-us-midwestern-corn-and-soybean-information-mapped-using-satellite-data)
 
 ## Water
 
-- [Freshwater ecosystems explorer](https://www.sdg661.app/)
+- [**Freshwater ecosystems explorer**](https://www.sdg661.app/)
 
 ## Economic
 
-- [IMF Global Economic Data](https://www.imf.org/en/Data)
-- [United States Department of Labor: Bureau of Labor Statistics](http://www.bls.gov/data/)
+- [**IMF Global Economic Data**](https://www.imf.org/en/Data)
+- [**United States Department of Labor: Bureau of Labor Statistics**](http://www.bls.gov/data/)
 This database consists of economic data for the United States, including data on on inflation, prices, and time use.
-- [EORA World MRIO](http://worldmrio.com/): This global supply chain database consists of a multi-region input-output table with matching environmental and social satellite accounts for 190 countries. The database includes over 15,000 sectors for 1990-2015 and a range of environmental indicators, including GHG emissions, air pollution, energy use, water requirements, land occupation and N and P emissions.
+- [**EORA World MRIO](http://worldmrio.com/**): This global supply chain database consists of a multi-region input-output table with matching environmental and social satellite accounts for 190 countries. The database includes over 15,000 sectors for 1990-2015 and a range of environmental indicators, including GHG emissions, air pollution, energy use, water requirements, land occupation and N and P emissions.
 - [**The World Bank: Global Consumption Database**](http://datatopics.worldbank.org/consumption/)
 This database consists of data on household consumption patterns in developing countries based on household surveys. Four levels of consumption are used to segment the market in each country: lowest, low, middle, and higher. They are based on global income distribution data, which rank the global population by income per capita. More details on the data can be found [**here**](http://datatopics.worldbank.org/consumption/detail#datastandardization).
 - [**Bureau of Economic Analysis**](https://www.bea.gov/data/gdp)
@@ -136,11 +138,11 @@ This data is maintained by the United Nations and consists of reported bilateral
 
 ## Political
 
-- [Database of Political Institituions](https://www.iadb.org/en/research-and-data/dpi2020) (Cesi Cruz)
-- [SPID: State policy database](https://dataverse.harvard.edu/dataverse/spid)
+- [**Database of Political Institituions**](https://www.iadb.org/en/research-and-data/dpi2020) (Cesi Cruz)
+- [**SPID: State policy database**](https://dataverse.harvard.edu/dataverse/spid)
 
 ## Projections
-- [The Intergovernmental Panel on Climate Change (IPCC): Climate Change Projection data](https://www.ipcc-data.org/)
+- [**The Intergovernmental Panel on Climate Change (IPCC): Climate Change Projection data**](https://www.ipcc-data.org/)
 The IPCC produces several projections for climate change scenarios for socioeconomic data based on different potential scenarios. 
 
 # Acknowledgements
