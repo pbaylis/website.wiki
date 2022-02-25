@@ -1,6 +1,6 @@
 This wiki page contains a list of datasets that may be useful for environmental economics and other related fields.
 
-SCOPE: This scope of this page is limited to publicly available data sources thatare likely to be useful for empirical social science research on environmental topics. Of course, a nearly infinite number of datasets could fall into this category. Panel datasets with variation at the subnational (e.g., state/province/county/city/household/individual) level and over time are of particular interest. As are gridded datasets since they can easily be converted to match the desired subnational unit. Datasets on environmental conditions like weather, pollution, natural disasters, topography, and so on will likely be a large part of the search, but economic and social data that either affects or is affected by environmental conditions like population, income, risk-taking, and so on are also of interest.
+SCOPE: This scope of this page is limited to publicly available data sources that are likely to be useful for empirical social science research on environmental topics. Of course, a nearly infinite number of datasets could fall into this category. Panel datasets with variation at the subnational (e.g., state/province/county/city/household/individual) level and over time are of particular interest. As are gridded datasets since they can easily be converted to match the desired subnational unit. Datasets on environmental conditions like weather, pollution, natural disasters, topography, and so on will likely be a large part of the search, but economic and social data that either affects or is affected by environmental conditions like population, income, risk-taking, and so on are also of interest.
 
 TODOs
 
@@ -19,6 +19,7 @@ TODOs
 - https://edg.epa.gov/metadata/catalog/main/home.page
 - Yale [75 Sources of Economic Data](https://library.law.yale.edu/news/75-sources-economic-data-statistics-reports-and-commentary) (USA)
 - https://dataforgood.facebook.com/
+- OECD Statistics https://stats.oecd.org/
 
 ## Data Catalogs
 
@@ -49,6 +50,8 @@ This database consists of information and estimates on price and income elastici
 This database provides population data and projections for each country from 1950–2100 and food production, food trade, and agriculture-related resource use data for 1961–2014. There is also a suite of food security indices. In order to provide complete spatial and temporal coverage, some data provided is interpolated or modeled. One should pay close attention to the documentation before proceeding with an analysis.
 - [**Food and Agriculture Organization (FAO) Fisheries and Aquaculture Department: FishStatJ**](http://www.fao.org/fishery/statistics/software/fishstatj/en)
 This database consists of productions and trade data in terms of price and quantity by country for 1950–2012. FishStat allows for multiple species and commodity grouping schemes to facilitate matching across data sources. It should be noted though that there is not complete consistency between the production by source and production and trade data sets.
+- [**Eurostat Agricultural Data**](https://ec.europa.eu/eurostat/web/agriculture/data/database)
+This database contains agricultural production, agricultural environmental accounts, and economic accounts for EU nations.
 
 ## Food
 
@@ -81,13 +84,17 @@ The National Oceanic and Atmospheric Administration (NOAA) maintains US fisherie
     - BC [Air Quality Data](https://www2.gov.bc.ca/gov/content/environment/air-land-water/air/air-quality/current-air-quality-data)
     - US EPA [Air Quality Data](https://www.epa.gov/outdoor-air-quality-data)
     - US EPA [Air Markets Program Data](https://ampd.epa.gov/ampd/)
+    - EU EEA [Air Pollution Data](https://www.eea.europa.eu/themes/air/explore-air-pollution-data)
+    - London Air Quality Data [LAEI](https://data.london.gov.uk/air-quality/)
   - Water pollution
     - [Canada National Long-term Water Quality Monitoring Data](https://open.canada.ca/data/en/dataset/67b44816-9764-4609-ace1-68dc1764e9ea) 
     - USGS [Water Quality Data](https://water.usgs.gov/owq/data.html)
 - Natural disasters
   - [EMDAT](https://www.emdat.be/)
   - [HURDAT](https://www.nhc.noaa.gov/data/) - Hurricanes
-  - [DESINVENTAR - Disaster Inventory System](https://www.desinventar.net/)
+  - [DESINVENTAR - Disaster Inventory System](https://www.desinventar.net/) 
+  - [NRCAN - Earthquakes](https://earthquakescanada.nrcan.gc.ca/stndon/NEDB-BNDS/index-en.php)
+  - [USGS - Earthquakes] (https://www.usgs.gov/programs/earthquake-hazards/data)
 - [NSEEE - Climate Change Belief](http://closup.umich.edu/national-surveys-on-energy-and-environment)
  
 
@@ -131,6 +138,10 @@ This data is maintained by the United Nations and consists of reported bilateral
 
 - [Database of Political Institituions](https://www.iadb.org/en/research-and-data/dpi2020) (Cesi Cruz)
 - [SPID: State policy database](https://dataverse.harvard.edu/dataverse/spid)
+
+## Projections
+- [The Intergovernmental Panel on Climate Change (IPCC): Climate Change Projection data](https://www.ipcc-data.org/)
+The IPCC produces several projections for climate change scenarios for socioeconomic data based on different potential scenarios. 
 
 # Acknowledgements
 
