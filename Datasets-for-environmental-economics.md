@@ -99,7 +99,9 @@ The National Oceanic and Atmospheric Administration (NOAA) maintains US fisherie
   - [USGS - Earthquakes] (https://www.usgs.gov/programs/earthquake-hazards/data)
 - [NSEEE - Climate Change Belief](http://closup.umich.edu/national-surveys-on-energy-and-environment)
  
+## Resources
 
+- [The Global Resources Dataset (Mike Denly)](https://mikedenly.com/datasets/global-resources-dataset)
 
 ## Health
 
