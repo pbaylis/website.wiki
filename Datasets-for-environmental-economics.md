@@ -14,14 +14,22 @@ TODOs
 ## Sources to draw from
 |Site | Information |
 |----| ------|
-|[**Geographic Information System Socioeconomic Data**](https://gis.ucar.edu/data/socioeconomic) |<details><summary>More info</summary><br> Locating spatial data and information available through Internet servers or GIS data clearinghouses. Data include Climate Change Scenarios, Extreme Heat Climate maps, and other Climate data. The website also has useful tutorials on learning how GIS works.</details>|
-|[**Environmental Protection Agency Economic Resources**](https://www.epa.gov/environmental-economics/environmental-economic-resources)|<details><summary>More info</summary><br>Datasets and Reports on pollution data in the USA for pollution (Air quality, hazardous waste, non-attainment areas, clear air Markets and more). The website has useful information on regulations, policies, criteria, and goals from the EPA. </details>|
-|[**Earth Data from Nasa**](https://earthdata.nasa.gov/learn/pathfinders/covid-19/environmental-impacts)|<details><summary>More info</summary><br>Similar to the GIS data above but with global information for air quality, nighttime light, water quality, biological diversity, and socioeconomic data. This is an excellent source to verify reported data from other sources. The Data Pathfinder is extremely useful to find data on specific questions like Health and Air Quality Data, Biological Diversity and Ecological Forecasting Data, and Agriculture and Water Resources data.</details>|
-|[**United States Environmental Protection Agency**](https://edg.epa.gov/metadata/catalog/main/home.page)|<details><summary>More info</summary><br></details>|
-|[**Yale - 75 Sources of Economic Data**](https://library.law.yale.edu/news/75-sources-economic-data-statistics-reports-and-commentary)|<details><summary>More info</summary><br></details>|
-|[**Data for Good**](https://dataforgood.facebook.com/)|<details><summary>More info</summary><br></details>|
-|[**OECD Statistics**](https://stats.oecd.org/)|<details><summary>More info</summary><br></details>|
-|[**Our World in Data**](https://ourworldindata.org/)|<details><summary>More info</summary><br></details>|
+|[**Geographic Information System Socioeconomic Data**](https://gis.ucar.edu/data/socioeconomic) |<details><summary>More info</summary>
+<br> Locating spatial data and information available through Internet servers or GIS data clearinghouses. Data include Climate Change Scenarios, Extreme Heat Climate maps, and other Climate data. The website also has useful tutorials on learning how GIS works.</details>|
+|[**Environmental Protection Agency Economic Resources**](https://www.epa.gov/environmental-economics/environmental-economic-resources)|<details><summary>More info</summary>
+<br>Datasets and Reports on pollution data in the USA for pollution (Air quality, hazardous waste, non-attainment areas, clear air Markets and more). The website has useful information on regulations, policies, criteria, and goals from the EPA. </details>|
+|[**Earth Data from Nasa**](https://earthdata.nasa.gov/learn/pathfinders/covid-19/environmental-impacts)|<details><summary>More info</summary>
+<br>Similar to the GIS data above but with global information for air quality, nighttime light, water quality, biological diversity, and socioeconomic data. This is an excellent source to verify reported data from other sources. The Data Pathfinder is extremely useful to find data on specific questions like Health and Air Quality Data, Biological Diversity and Ecological Forecasting Data, and Agriculture and Water Resources data.</details>|
+|[**United States Environmental Protection Agency**](https://edg.epa.gov/metadata/catalog/main/home.page)|<details><summary>More info</summary>
+<br>The EPA has data on precipitation (don't use rain as an instrument), US temperature, basin boundaries, glaciers, heat-related hospitalizations, unusual temperatures in each region, environmental justice, and more. The data is available at the national and some regional levels. The website is mostly descriptive and some data sources may be hosted on other websites or through other agencies.</details>|
+|[**Yale Law - 75 Sources of Economic Data**](https://library.law.yale.edu/news/75-sources-economic-data-statistics-reports-and-commentary)|<details><summary>More info</summary>
+<br>A website that looks much like this one with 75 links. The links are mostly to US department and Bureau websites for the US data with the addition of a few international sites. This site is may be useful if you are looking for environmental laws or regulations in the US.</details>|
+|[**Data for Good from Meta**](https://dataforgood.facebook.com/)|<details><summary>More info</summary>
+<br>Meta (Facebook) data that can be used to track populations, mobility, connections, electrical and network coverage, economic poverty, business trends, other information collected by Meta. The data for climate conversations and CrowdTangle can be used to analyze public discussion on climate change, environmentalism, and economics.</details>|
+|[**OECD Statistics**](https://stats.oecd.org/)|<details><summary>More info</summary>
+<br>A detailed catalog of data from the OECD countries on Agriculture and Fisheries, Demography and Population, Development, Economic Projections, Education and Training, Environment (Air and Climate, Water, Waste, Forests, Environmental Policy (Fossil Fuel Subsidies and taxes)...), Finance, Globalization, Health, Industry, Communication Abilities, International Trade, Labour, National Accounts, Economic Indicators, Productivity, Prices and PPP, Taxation and Regulation, Transportation, and more. Each category has subcategories. The data is easily downloadable and viewable within the website.</details>|
+|[**Our World in Data**](https://ourworldindata.org/)|<details><summary>More info</summary>
+<br>Data on poverty, disease, hunger, climate change, war, existential risks, and inequality (and dozens of other topics. They write many articles on many different topics and are a trusted source of data for the top universities and news outlets around the world.  </details>|
 
 ## Data Catalogs
 
