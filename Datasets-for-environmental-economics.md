@@ -75,7 +75,9 @@ TODOs
 |[**UN Food and Agriculture: Fisheries and Aquaculture**](https://www.fao.org/fishery/en/statistics/collections)|<details><summary>More info</summary><br>Global statistics on aquaculture production, fishing capture, number of fishers, as well as data specific the regions such as Eastern Central Atlantic, Mediterranean, Southeast Atlantic, and others.</details>|
 
 ## Environment
+
 ### Weather
+
   |Site | Information |
   |------|------|
   |Climate Canada [Historical Climate Data](http://climate.weather.gc.ca/)|<details><summary>More info</summary><br> </details>|
@@ -86,6 +88,7 @@ TODOs
   |[Pangeo weather and climate data](https://mldata.pangeo.io/#)|<details><summary>More info</summary><br>A mix of processed and raw files, includes historical (gridded) data and projections. </details>| 
 
 ###Pollution
+
  - Air pollution
   |Site | Information |
   |------|------|
@@ -102,6 +105,7 @@ TODOs
   |USGS [Water Quality Data](https://water.usgs.gov/owq/data.html)|<details><summary>More info</summary><br> </details>|
 
 ###Natural disasters
+
   |Site | Information |
   |------|------|
   |[EMDAT](https://www.emdat.be/)|<details><summary>More info</summary><br> </details>|
