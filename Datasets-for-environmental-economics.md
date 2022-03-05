@@ -72,32 +72,35 @@ TODOs
 |----| ------|
 |[**Sea Around Us**](http://www.seaaroundus.org/data/#/eez)|<details><summary>More info</summary><br>This database estimates marine extractions for each country from 1950–present. The data can be disaggregated by industrial, artisanal, recreational, or subsistence sectors, by taxon, and by reported vs. unreported.</details>|
 |[**NOAA Commercial Fisheries Statistics**](https://www.st.nmfs.noaa.gov/commercial-fisheries/)|<details><summary>More info</summary><br>The National Oceanic and Atmospheric Administration (NOAA) maintains US fisheries landings and trade statistics. Additional US trade data is available through the [**US Census data portal**](https://www.census.gov/foreign-trade/index.html).</details>|
-- [**UN Food and Agriculture: Fisheries and Aquaculture**](https://www.fao.org/fishery/en/statistics/collections)|<details><summary>More info</summary><br>Global statistics on aquaculture production, fishing capture, number of fishers, as well as data specific the regions such as Eastern Central Atlantic, Mediterranean, Southeast Atlantic, and others.</details>|
+|[**UN Food and Agriculture: Fisheries and Aquaculture**](https://www.fao.org/fishery/en/statistics/collections)|<details><summary>More info</summary><br>Global statistics on aquaculture production, fishing capture, number of fishers, as well as data specific the regions such as Eastern Central Atlantic, Mediterranean, Southeast Atlantic, and others.</details>|
 
 ## Environment
 ### Weather
-   |Site | Information |
-   |------|------|
-   |Climate Canada [Historical Climate Data](http://climate.weather.gc.ca/)|<details><summary>More info</summary><br> </details>|
-   |US NOAA [Climate Data Online](http://www.ncdc.noaa.gov/cdo-web)|<details><summary>More info</summary><br> </details>|
-  - Natural disasters
-    - Hurricanes
-        - US NOAA [NHC Data Archive](https://www.nhc.noaa.gov/data/)
-   |Princeton [gridded weather data](http://hydrology.princeton.edu/data.pgf.php)|<details><summary>More info</summary><br>(1948-2008) </details>| 
-   |[Berkeley Earth weather data](http://berkeleyearth.org/data/)|<details><summary>More info</summary><br> </details>|
-   |[WorldClim](https://www.worldclim.org/)|<details><summary>More info</summary><br>Global climate layers (gridded climate data) with a spatial resolution of about 1 km. </details>| 
-   |[Pangeo weather and climate data](https://mldata.pangeo.io/#)|<details><summary>More info</summary><br>A mix of processed and raw files, includes historical (gridded) data and projections. </details>| 
+  |Site | Information |
+  |------|------|
+  |Climate Canada [Historical Climate Data](http://climate.weather.gc.ca/)|<details><summary>More info</summary><br> </details>|
+  |US NOAA [Climate Data Online](http://www.ncdc.noaa.gov/cdo-web)|<details><summary>More info</summary><br> </details>|
+  |Princeton [gridded weather data](http://hydrology.princeton.edu/data.pgf.php)|<details><summary>More info</summary><br>(1948-2008) </details>| 
+  |[Berkeley Earth weather data](http://berkeleyearth.org/data/)|<details><summary>More info</summary><br> </details>|
+  |[WorldClim](https://www.worldclim.org/)|<details><summary>More info</summary><br>Global climate layers (gridded climate data) with a spatial resolution of about 1 km. </details>| 
+  |[Pangeo weather and climate data](https://mldata.pangeo.io/#)|<details><summary>More info</summary><br>A mix of processed and raw files, includes historical (gridded) data and projections. </details>| 
 ###Pollution
-  - Air pollution
-    |BC [Air Quality Data](https://www2.gov.bc.ca/gov/content/environment/air-land-water/air/air-quality/current-air-quality-data)|<details><summary>More info</summary><br> </details>|
-    |US EPA [Air Quality Data](https://www.epa.gov/outdoor-air-quality-data)|<details><summary>More info</summary><br> </details>|
-    |US EPA [Air Markets Program Data](https://ampd.epa.gov/ampd/)|<details><summary>More info</summary><br> </details>|
-    |EU EEA [Air Pollution Data](https://www.eea.europa.eu/themes/air/explore-air-pollution-data)|<details><summary>More info</summary><br> </details>|
-    |London Air Quality Data [LAEI](https://data.london.gov.uk/air-quality/)|<details><summary>More info</summary><br> </details>|
-  - Water pollution
-    - [Canada National Long-term Water Quality Monitoring Data](https://open.canada.ca/data/en/dataset/67b44816-9764-4609-ace1-68dc1764e9ea)|<details><summary>More info</summary><br> </details>| 
-    - USGS [Water Quality Data](https://water.usgs.gov/owq/data.html)|<details><summary>More info</summary><br> </details>|
+ - Air pollution
+  |Site | Information |
+  |------|------|
+  |BC [Air Quality Data](https://www2.gov.bc.ca/gov/content/environment/air-land-water/air/air-quality/current-air-quality-data)|<details><summary>More info</summary><br> </details>|
+  |US EPA [Air Quality Data](https://www.epa.gov/outdoor-air-quality-data)|<details><summary>More info</summary><br> </details>|
+  |US EPA [Air Markets Program Data](https://ampd.epa.gov/ampd/)|<details><summary>More info</summary><br> </details>|
+  |EU EEA [Air Pollution Data](https://www.eea.europa.eu/themes/air/explore-air-pollution-data)|<details><summary>More info</summary><br> </details>|
+  |London Air Quality Data [LAEI](https://data.london.gov.uk/air-quality/)|<details><summary>More info</summary><br> </details>|
+ - Water pollution
+  |Site | Information |
+  |------|------|
+  |[Canada National Long-term Water Quality Monitoring Data](https://open.canada.ca/data/en/dataset/67b44816-9764-4609-ace1-68dc1764e9ea)|<details><summary>More info</summary><br> </details>| 
+  |USGS [Water Quality Data](https://water.usgs.gov/owq/data.html)|<details><summary>More info</summary><br> </details>|
 ###Natural disasters
+  |Site | Information |
+  |------|------|
   |[EMDAT](https://www.emdat.be/)|<details><summary>More info</summary><br> </details>|
   |[HURDAT](https://www.nhc.noaa.gov/data/)|<details><summary>More info</summary><br> Hurricanes </details>| 
   |[DESINVENTAR - Disaster Inventory System](https://www.desinventar.net/)|<details><summary>More info</summary><br> </details>|
