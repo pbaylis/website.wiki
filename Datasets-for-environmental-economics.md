@@ -14,9 +14,10 @@ TODOs
 ## Sources to draw from
 |Site | Information |
 |----| ------|
-|- [Geographic Information System](https://gis.ucar.edu/data/socioeconomic) |<details><summary>More info</summary><br> Locating spatial data and information available through Internet servers or GIS data clearinghouses. Data include Climate Change Scenarios, Extreme Heat Climate maps, and other Climate data. The website also has useful tutorials on learning how GIS works.</details>|
+|[**Geographic Information System Socioeconomic Data**](https://gis.ucar.edu/data/socioeconomic) |<details><summary>More info</summary><br> Locating spatial data and information available through Internet servers or GIS data clearinghouses. Data include Climate Change Scenarios, Extreme Heat Climate maps, and other Climate data. The website also has useful tutorials on learning how GIS works.</details>|
+|[**Environmental Protection Agency Economic Resources**](https://www.epa.gov/environmental-economics/environmental-economic-resources)|<details><summary>More info</summary><br>Datasets and Reports on pollution data in the USA for pollution (Air quality, hazardous waste, non-attainment areas, clear air Markets and more). The website has useful information on regulations, policies, criteria, and goals from the EPA. </details>|
+ta include Climate Change Scenarios, Extreme Heat Climate maps, and other Climate data. The website also has useful tutorials on learning how GIS works.</details>|
 
-- [**Environmental Protection Agency Economic Resources**](https://www.epa.gov/environmental-economics/environmental-economic-resources)
 - https://earthdata.nasa.gov/learn/pathfinders/covid-19/environmental-impacts
 - https://edg.epa.gov/metadata/catalog/main/home.page
 - Yale [75 Sources of Economic Data](https://library.law.yale.edu/news/75-sources-economic-data-statistics-reports-and-commentary) (USA)
