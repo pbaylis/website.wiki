@@ -16,14 +16,12 @@ TODOs
 |----| ------|
 |[**Geographic Information System Socioeconomic Data**](https://gis.ucar.edu/data/socioeconomic) |<details><summary>More info</summary><br> Locating spatial data and information available through Internet servers or GIS data clearinghouses. Data include Climate Change Scenarios, Extreme Heat Climate maps, and other Climate data. The website also has useful tutorials on learning how GIS works.</details>|
 |[**Environmental Protection Agency Economic Resources**](https://www.epa.gov/environmental-economics/environmental-economic-resources)|<details><summary>More info</summary><br>Datasets and Reports on pollution data in the USA for pollution (Air quality, hazardous waste, non-attainment areas, clear air Markets and more). The website has useful information on regulations, policies, criteria, and goals from the EPA. </details>|
-ta include Climate Change Scenarios, Extreme Heat Climate maps, and other Climate data. The website also has useful tutorials on learning how GIS works.</details>|
-
-- https://earthdata.nasa.gov/learn/pathfinders/covid-19/environmental-impacts
-- https://edg.epa.gov/metadata/catalog/main/home.page
-- Yale [75 Sources of Economic Data](https://library.law.yale.edu/news/75-sources-economic-data-statistics-reports-and-commentary) (USA)
-- https://dataforgood.facebook.com/
-- [**OECD Statistics**](https://stats.oecd.org/)
-- [**Our World in Data**](https://ourworldindata.org/)
+|[**Earth Data from Nasa**](https://earthdata.nasa.gov/learn/pathfinders/covid-19/environmental-impacts)|<details><summary>More info</summary><br>Similar to the GIS data above but with global information for air quality, nighttime light, water quality, biological diversity, and socioeconomic data. This is an excellent source to verify reported data from other sources. The Data Pathfinder is extremely useful to find data on specific questions like Health and Air Quality Data, Biological Diversity and Ecological Forecasting Data, and Agriculture and Water Resources data.</details>|
+|[**United States Environmental Protection Agency**](https://edg.epa.gov/metadata/catalog/main/home.page)|<details><summary>More info</summary><br></details>|
+|[**Yale - 75 Sources of Economic Data**](https://library.law.yale.edu/news/75-sources-economic-data-statistics-reports-and-commentary)|<details><summary>More info</summary><br></details>|
+|[**Data for Good**](https://dataforgood.facebook.com/)|<details><summary>More info</summary><br></details>|
+|[**OECD Statistics**](https://stats.oecd.org/)|<details><summary>More info</summary><br></details>|
+|[**Our World in Data**](https://ourworldindata.org/)|<details><summary>More info</summary><br></details>|
 
 ## Data Catalogs
 
