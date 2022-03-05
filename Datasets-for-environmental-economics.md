@@ -13,7 +13,7 @@ TODOs
 
 ## Sources to draw from
 
-- https://gis.ucar.edu/data/socioeconomic
+- [Geographic Information System](https://gis.ucar.edu/data/socioeconomic){:target="_blank" rel="noopener"}
 - https://www.epa.gov/environmental-economics/environmental-economic-resources
 - https://earthdata.nasa.gov/learn/pathfinders/covid-19/environmental-impacts
 - https://edg.epa.gov/metadata/catalog/main/home.page
