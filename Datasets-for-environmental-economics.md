@@ -24,13 +24,14 @@ TODOs
 |[**Our World in Data**](https://ourworldindata.org/)|<details><summary>More info</summary><br>Data on poverty, disease, hunger, climate change, war, existential risks, and inequality (and dozens of other topics. They write many articles on many different topics and are a trusted source of data for the top universities and news outlets around the world.  </details>|
 
 ## Data Catalogs
-
-- [**Google Dataset Search**](https://datasetsearch.research.google.com/)
-- [**Open datasets for Machine Learning**](https://medium.com/datadriveninvestor/the-50-best-public-datasets-for-machine-learning-d80e9f030279)
-- [**UToronto Education Data List**](https://guides.library.utoronto.ca/edu-data/edu-data-canadian)
-- [**JPal US Data**](https://www.povertyactionlab.org/admindatacatalog)
-- Plamen Nikolov's [**Useful Datasets for Development Economics Research**](https://users.nber.org/~nikolovp/studentresources/datasets.pdf)
-- [**Data in Economic History (Giuliano and Matranga 2020)**](https://www.nber.org/system/files/working_papers/w27967/w27967.pdf)
+|Site | Information |
+|----| ------|
+|[**Open datasets for Machine Learning**](https://medium.com/datadriveninvestor/the-50-best-public-datasets-for-machine-learning-d80e9f030279)|<details><summary>More info</summary><br>A site that helps you navigate other dataset sites and helps find datasets for machine learning. There are many sites listed, some of which are environmental and/or economics related. Importantly, this website can help you learn how to do machine learning which you may apply to other situations.</details>|
+|[**Google Dataset Search**](https://datasetsearch.research.google.com/)|<details><summary>More info</summary><br>Google Search for datasets with filters on what type of dataset, topics, format, usage rights, and updated information date.</details>|
+|[**UToronto Education Data List**](https://guides.library.utoronto.ca/edu-data/edu-data-canadian)|<details><summary>More info</summary><br>A brief and non-exhaustive catalog of Canadian data sources.</details>|
+|[**JPal US Data**](https://www.povertyactionlab.org/admindatacatalog)|<details><summary>More info</summary><br>A well organized dataset search site for data in the US and Canada for many economic sectors and socioeconomic data. The website is aimed towards poverty data but there is substantial overlap with environmental data. </details>|
+|Plamen Nikolov's [**Useful Datasets for Development Economics Research**](https://users.nber.org/~nikolovp/studentresources/datasets.pdf)|<details><summary>More info</summary><br> </details>|
+|[**Data in Economic History (Giuliano and Matranga 2020)**](https://www.nber.org/system/files/working_papers/w27967/w27967.pdf)|<details><summary>More info</summary><br> </details>|
 
 ## Household survey
 
