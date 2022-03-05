@@ -122,15 +122,14 @@ TODOs
 - [The Global Resources Dataset (Mike Denly)](https://mikedenly.com/datasets/global-resources-dataset)
 
 ## Health
+  |Site | Information |
+  |------|------|
+  |[**StatCan Health Data**](https://www.canada.ca/en/services/health/data.html)|<details><summary>More info</summary><br> </details>|
+  |[**US HealthData.gov**](https://healthdata.gov/)|<details><summary>More info</summary><br> </details>|
+  |[**Institute for Health Metrics and Evaluation (IHME): Global Health Data Exchange (GHDx)**](http://ghdx.healthdata.org/)|<details><summary>More info</summary><br>This data set provides estimates for health and demographic data using Bayesian models which are informed by a range of researcher, government, and NGO data. The estimates include uncertainty and the code generating the estimates is available. Among other estimates, the database contains estimates of deaths by cause (including protein-energy malnutrition, iodine deficiency, iron-deficiency anemia, and other nutritional deficiencies). There is good documentation for the estimates, but one must be careful to know what data went into the models so as not to test an effect when non-independent data were used in the estimate. The article describing the data includes a supplementary file detailing the estimation methods and can be found [**here**](https://www.sciencedirect.com/science/article/pii/S0140673614616822?via%3Dihub). </details>|
+ |[**The World Bank: Subnational Malnutrition**](http://databank.worldbank.org/data/reports.aspx?source=subnational-malnutrition-database)|<details><summary>More info</summary><br>Database with subnational estimates of child malnutrition (prevalence for stunting, underweight, overweight, wasting and severe wasting indicators) using available data up to 2012. Data can be accessed using an API. These statistics by quintile are available in the World Bank&#39;s &quot;Health Nutrition and Population Statistics by Wealth Quintile&quot; database. </details>|
+ |[**World Health Organization (WHO): Mortality Database**](http://www.who.int/healthinfo/mortality_data/en/)|<details><summary>More info</summary><br>The WHO Mortality Database is a compilation of mortality data by age, sex and cause of death, as reported annually by Member States from their civil registration systems. </details>|
 
-- [**StatCan Health Data**](https://www.canada.ca/en/services/health/data.html)
-- [**US HealthData.gov**](https://healthdata.gov/)
-- [**Institute for Health Metrics and Evaluation (IHME): Global Health Data Exchange (GHDx)**](http://ghdx.healthdata.org/)
-This data set provides estimates for health and demographic data using Bayesian models which are informed by a range of researcher, government, and NGO data. The estimates include uncertainty and the code generating the estimates is available. Among other estimates, the database contains estimates of deaths by cause (including protein-energy malnutrition, iodine deficiency, iron-deficiency anemia, and other nutritional deficiencies). There is good documentation for the estimates, but one must be careful to know what data went into the models so as not to test an effect when non-independent data were used in the estimate. The article describing the data includes a supplementary file detailing the estimation methods and can be found [**here**](https://www.sciencedirect.com/science/article/pii/S0140673614616822?via%3Dihub).
-- [**The World Bank: Subnational Malnutrition**](http://databank.worldbank.org/data/reports.aspx?source=subnational-malnutrition-database)
-Database with subnational estimates of child malnutrition (prevalence for stunting, underweight, overweight, wasting and severe wasting indicators) using available data up to 2012. Data can be accessed using an API. These statistics by quintile are available in the World Bank&#39;s &quot;Health Nutrition and Population Statistics by Wealth Quintile&quot; database.
-- [**World Health Organization (WHO): Mortality Database**](http://www.who.int/healthinfo/mortality_data/en/)
-The WHO Mortality Database is a compilation of mortality data by age, sex and cause of death, as reported annually by Member States from their civil registration systems.
 
 
 ## Water
@@ -138,20 +137,18 @@ The WHO Mortality Database is a compilation of mortality data by age, sex and ca
 - [**Freshwater ecosystems explorer**](https://www.sdg661.app/)
 
 ## Economic
+  |Site | Information |
+  |------|------|
+  |[**IMF Global Economic Data**](https://www.imf.org/en/Data)|<details><summary>More info</summary><br> </details>|
+  |[**United States Department of Labor: Bureau of Labor Statistics**](http://www.bls.gov/data/)|<details><summary>More info</summary><br>This database consists of economic data for the United States, including data on on inflation, prices, and time use. </details>|
+  |[**EORA World MRIO](http://worldmrio.com/**)|<details><summary>More info</summary><br>This global supply chain database consists of a multi-region input-output table with matching environmental and social satellite accounts for 190 countries. The database includes over 15,000 sectors for 1990-2015 and a range of environmental indicators, including GHG emissions, air pollution, energy use, water requirements, land occupation and N and P emissions. </details>| 
+  |[**The World Bank: Global Consumption Database**](http://datatopics.worldbank.org/consumption/)|<details><summary>More info</summary><br>This database consists of data on household consumption patterns in developing countries based on household surveys. Four levels of consumption are used to segment the market in each country: lowest, low, middle, and higher. They are based on global income distribution data, which rank the global population by income per capita. More details on the data can be found [**here**](http://datatopics.worldbank.org/consumption/detail#datastandardization). </details>|
+  |[**Bureau of Economic Analysis**](https://www.bea.gov/data/gdp)|<details><summary>More info</summary><br>This database includes a range of economic data for the US, including GDP, employment by industry, price indices, and international trade. </details>|
+- [**United Nations: COMTRADE**](http://comtrade.un.org/)|<details><summary>More info</summary><br>This data is maintained by the United Nations and consists of reported bilateral trade data (annually and monthly) for commodities (using HS codes). This data is publicly available when accessing a limited number of records. A subscription allows bulk downloads and access to a derived data product produced by CEPII, the [**BACI**](http://www.cepii.fr/cepii/en/bdd_modele/presentation.asp?id=1) trade data. </details>|
+- [**Data for Good Population Density Maps**](https://dataforgood.facebook.com/dfg/tools/high-resolution-population-density-maps)|<details><summary>More info</summary><br> </details>|
+- [**Urban Emissions in India**](https://urbanemissions.info/india-air-quality/india-ncap-landcover-classification/)|<details><summary>More info</summary><br> </details>|
 
-- [**IMF Global Economic Data**](https://www.imf.org/en/Data)
-- [**United States Department of Labor: Bureau of Labor Statistics**](http://www.bls.gov/data/)
-This database consists of economic data for the United States, including data on on inflation, prices, and time use.
-- [**EORA World MRIO](http://worldmrio.com/**): This global supply chain database consists of a multi-region input-output table with matching environmental and social satellite accounts for 190 countries. The database includes over 15,000 sectors for 1990-2015 and a range of environmental indicators, including GHG emissions, air pollution, energy use, water requirements, land occupation and N and P emissions.
-- [**The World Bank: Global Consumption Database**](http://datatopics.worldbank.org/consumption/)
-This database consists of data on household consumption patterns in developing countries based on household surveys. Four levels of consumption are used to segment the market in each country: lowest, low, middle, and higher. They are based on global income distribution data, which rank the global population by income per capita. More details on the data can be found [**here**](http://datatopics.worldbank.org/consumption/detail#datastandardization).
-- [**Bureau of Economic Analysis**](https://www.bea.gov/data/gdp)
-This database includes a range of economic data for the US, including GDP, employment by industry, price indices, and international trade.
 - The Commodity Flow Survey (CFS), undertaken through a partnership between the Census Bureau and the Bureau of Transportation Statistics (BTS) is conducted every 5 years  as part of the Economic Census. The CFS produces data on the movement of goods in the United States. It provides information on commodities shipped, their value, weight, and mode of transportation, as well as the origin and destination of shipments of commodities from manufacturing, mining, wholesale, and selected retail and services establishments.
-- [**United Nations: COMTRADE**](http://comtrade.un.org/)
-This data is maintained by the United Nations and consists of reported bilateral trade data (annually and monthly) for commodities (using HS codes). This data is publicly available when accessing a limited number of records. A subscription allows bulk downloads and access to a derived data product produced by CEPII, the [**BACI**](http://www.cepii.fr/cepii/en/bdd_modele/presentation.asp?id=1) trade data.
-- https://dataforgood.facebook.com/dfg/tools/high-resolution-population-density-maps
-- https://urbanemissions.info/india-air-quality/india-ncap-landcover-classification/
 
 ## Political
 
