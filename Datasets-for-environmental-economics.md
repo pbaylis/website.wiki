@@ -12,6 +12,7 @@ TODOs
 - Convert information to a usable database format.
 
 ## Sources to draw from
+
 |Site | Information |
 |----| ------|
 |[**OECD Statistics**](https://stats.oecd.org/)|<details><summary>More info</summary><br>A detailed catalog of data from the OECD countries on Agriculture and Fisheries, Demography and Population, Development, Economic Projections, Education and Training, Environment (Air and Climate, Water, Waste, Forests, Environmental Policy (Fossil Fuel Subsidies and taxes)...), Finance, Globalization, Health, Industry, Communication Abilities, International Trade, Labour, National Accounts, Economic Indicators, Productivity, Prices and PPP, Taxation and Regulation, Transportation, and more. Each category has subcategories. The data is easily downloadable and viewable within the website.</details>|
@@ -28,6 +29,7 @@ TODOs
 
 
 ## Data Catalogs
+
 |Site | Information |
 |----| ------|
 |[**Open datasets for Machine Learning**](https://medium.com/datadriveninvestor/the-50-best-public-datasets-for-machine-learning-d80e9f030279)|<details><summary>More info</summary><br>A site that helps you navigate other dataset sites and helps find datasets for machine learning. There are many sites listed, some of which are environmental and/or economics related. Importantly, this website can help you learn how to do machine learning which you may apply to other situations.</details>|
@@ -39,26 +41,25 @@ TODOs
 
 ## Household survey
 
-- [**The World Bank: Central Microdata Catalog**](http://microdata.worldbank.org/index.php/catalog/central)
-This database consists of national living standards and health surveys, including access to the surveys used.
-- [**USAID: Demographic and Health Surveys (DHS)**](http://dhsprogram.com/Data/)
-This is a database of survey data by country. The surveys are based on a set of model questionnaires, but are modified for each country and therefore are not identical. A description of this data is available [**here**](https://academic.oup.com/ije/article/41/6/1602/747345)
-- [**IHSN Household Survey Data**](http://catalog.ihsn.org/index.php/catalog#_r=1579063770420&collection=&country=&dtype=&from=1890&page=1&ps=&sid=&sk=Climate&sort_by=rank&sort_order=desc&to=2019&topic=&view=s)
+|Site | Information |
+|----| ------|
+|[**The World Bank: Central Microdata Catalog**](http://microdata.worldbank.org/index.php/catalog/central)<details><summary>More info</summary><br>This database consists of national living standards and health surveys, including access to the surveys used.</details>
+|[**USAID: Demographic and Health Surveys (DHS)**](http://dhsprogram.com/Data/)<details><summary>More info</summary><br> This is a database of survey data by country. The surveys are based on a set of model questionnaires, but are modified for each country and therefore are not identical. A description of this data is available [**here**](https://academic.oup.com/ije/article/41/6/1602/747345)</details>
+|[**IHSN Household Survey Data**}(http://catalog.ihsn.org/index.php/catalog#_r=1579063770420&collection=&country=&dtype=&from=1890&page=1&ps=&sid=&sk=Climate&sort_by=rank&sort_order=desc&to=2019&topic=&view=s)|<details><summary>More info</summary><br> </details>
 
 ## Agriculture
 
-- [**International Fertilizer Association Fertilizer Use by Crop**](https://www.fertilizer.org/En/Statistics/Agriculture_Committee_Databases.aspx): This data set contains fertilizer use by crop in the main fertilizer-consuming countries. The data covers 27 countries and the EU-27, which accounts for 94% of global fertilizer consumption.
-- [**FAO CropWat**](http://www.fao.org/land-water/databases-and-software/cropwat/en/): This computer program enables the calculation of crop water requirements and irrigation requirements based on soil, climate and crop data. 
-- [**Water Footprint Network Water Footprint Statistics**](http://waterfootprint.org/en/resources/waterstat/): This data set contains estimates for green, blue and grey water footprints of crops, derived crop products, biofuels, livestock products, and industrial products. All data are available at national and sub-national level.
-- [**United States Department of Agriculture Economic Research Service: Commodity and Food Elasticities**](http://www.ers.usda.gov/data-products/commodity-and-food-elasticities/demand-elasticities-from-literature.aspx)
+|Site | Information |
+|----| ------|
+|[**International Fertilizer Association Fertilizer Use by Crop**](https://www.fertilizer.org/En/Statistics/Agriculture_Committee_Databases.aspx)<details><summary>More info</summary><br>This data set contains fertilizer use by crop in the main fertilizer-consuming countries. The data covers 27 countries and the EU-27, which accounts for 94% of global fertilizer consumption.
+|[**FAO CropWat**](http://www.fao.org/land-water/databases-and-software/cropwat/en/)|<details><summary>More info</summary><br> This computer program enables the calculation of crop water requirements and irrigation requirements based on soil, climate and crop data. </details>
+|[**Water Footprint Network Water Footprint Statistics**](http://waterfootprint.org/en/resources/waterstat/)|<details><summary>More info</summary><br> This data set contains estimates for green, blue and grey water footprints of crops, derived crop products, biofuels, livestock products, and industrial products. All data are available at national and sub-national level.</details>
+|[**United States Department of Agriculture Economic Research Service: Commodity and Food Elasticities**](http://www.ers.usda.gov/data-products/commodity-and-food-elasticities/demand-elasticities-from-literature.aspx)|<details><summary>More info</summary><br> </details
 This database consists of information and estimates on price and income elasticities for agricultural products. Most of the demand elasticities in this data product are from academic and government research conducted in the United States on consumer demand, as published in working papers, dissertations, and peer-reviewed journals and as presented at professional conferences in the United States. The most fully covered countries are the United States and China, and the greatest number of demand studies are for vegetables, fruits, and grocery products such as coffee and ketchup.
-- [**Food and Agriculture Organization (FAO): FAOSTAT**](http://faostat3.fao.org/home/E)
-This database provides population data and projections for each country from 1950–2100 and food production, food trade, and agriculture-related resource use data for 1961–2014. There is also a suite of food security indices. In order to provide complete spatial and temporal coverage, some data provided is interpolated or modeled. One should pay close attention to the documentation before proceeding with an analysis.
-- [**Food and Agriculture Organization (FAO) Fisheries and Aquaculture Department: FishStatJ**](http://www.fao.org/fishery/statistics/software/fishstatj/en)
-This database consists of productions and trade data in terms of price and quantity by country for 1950–2012. FishStat allows for multiple species and commodity grouping schemes to facilitate matching across data sources. It should be noted though that there is not complete consistency between the production by source and production and trade data sets.
-- [**Eurostat Agricultural Data**](https://ec.europa.eu/eurostat/web/agriculture/data/database)
-This database contains agricultural production, agricultural environmental accounts, and economic accounts for EU nations.
-- [**Crop layers**](https://nasaharvest.org/news/twenty-years-historical-us-midwestern-corn-and-soybean-information-mapped-using-satellite-data)
+|[**Food and Agriculture Organization (FAO): FAOSTAT**](http://faostat3.fao.org/home/E)|<details><summary>More info</summary><br>This database provides population data and projections for each country from 1950–2100 and food production, food trade, and agriculture-related resource use data for 1961–2014. There is also a suite of food security indices. In order to provide complete spatial and temporal coverage, some data provided is interpolated or modeled. One should pay close attention to the documentation before proceeding with an analysis.</break>
+|[**Food and Agriculture Organization (FAO) Fisheries and Aquaculture Department: FishStatJ**](http://www.fao.org/fishery/statistics/software/fishstatj/en)|<details><summary>More info</summary><br>This database consists of productions and trade data in terms of price and quantity by country for 1950–2012. FishStat allows for multiple species and commodity grouping schemes to facilitate matching across data sources. It should be noted though that there is not complete consistency between the production by source and production and trade data sets.</break>
+|[**Eurostat Agricultural Data**](https://ec.europa.eu/eurostat/web/agriculture/data/database)|<details><summary>More info</summary><br>This database contains agricultural production, agricultural environmental accounts, and economic accounts for EU nations.</details>
+|[**Crop layers**](https://nasaharvest.org/news/twenty-years-historical-us-midwestern-corn-and-soybean-information-mapped-using-satellite-data)|<details><summary>More info</summary><br>Twenty years of satellite data for maize (corn) and soybean crops throughout the Midwestern United States. </details>
 
 
 ## Food
