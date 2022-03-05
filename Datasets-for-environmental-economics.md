@@ -43,9 +43,9 @@ TODOs
 
 |Site | Information |
 |----| ------|
-|[**The World Bank: Central Microdata Catalog**](http://microdata.worldbank.org/index.php/catalog/central)<details><summary>More info</summary><br>This database consists of national living standards and health surveys, including access to the surveys used.</details>
-|[**USAID: Demographic and Health Surveys (DHS)**](http://dhsprogram.com/Data/)<details><summary>More info</summary><br> This is a database of survey data by country. The surveys are based on a set of model questionnaires, but are modified for each country and therefore are not identical. A description of this data is available [**here**](https://academic.oup.com/ije/article/41/6/1602/747345)</details>
-|[**IHSN Household Survey Data**}(http://catalog.ihsn.org/index.php/catalog#_r=1579063770420&collection=&country=&dtype=&from=1890&page=1&ps=&sid=&sk=Climate&sort_by=rank&sort_order=desc&to=2019&topic=&view=s)|<details><summary>More info</summary><br> </details>
+|[**The World Bank: Central Microdata Catalog**](http://microdata.worldbank.org/index.php/catalog/central)|<details><summary>More info</summary><br>This database consists of national living standards and health surveys, including access to the surveys used.</details>|
+|[**USAID: Demographic and Health Surveys (DHS)**](http://dhsprogram.com/Data/)|<details><summary>More info</summary><br> This is a database of survey data by country. The surveys are based on a set of model questionnaires, but are modified for each country and therefore are not identical. A description of this data is available [**here**](https://academic.oup.com/ije/article/41/6/1602/747345)</details>|
+|[**IHSN Household Survey Data**](http://catalog.ihsn.org/index.php/catalog#_r=1579063770420&collection=&country=&dtype=&from=1890&page=1&ps=&sid=&sk=Climate&sort_by=rank&sort_order=desc&to=2019&topic=&view=s)|<details><summary>More info</summary><br> </details>|
 
 ## Agriculture
 
