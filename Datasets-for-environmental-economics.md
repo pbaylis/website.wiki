@@ -23,6 +23,8 @@ TODOs
 |[**United States Environmental Protection Agency**](https://edg.epa.gov/metadata/catalog/main/home.page)|<details><summary>More info</summary><br>The EPA has data on precipitation (don't use rain as an instrument), US temperature, basin boundaries, glaciers, heat-related hospitalizations, unusual temperatures in each region, environmental justice, and more. The data is available at the national and some regional levels. The website is mostly descriptive and some data sources may be hosted on other websites or through other agencies.</details>|
 |[**Statistics Canada**](https://www150.statcan.gc.ca/n1/en/type/data?MM=1)|<details><summary>More info</summary><br>Statistics Canada provides hundreds of datasets on various socioeconomic and environmental datasets. Data can be searched for by geography, frequency, subject, and by survey.|
 |[**Natural Resources Canada**](https://www.nrcan.gc.ca/earth-sciences/geography/atlas-canada/explore-our-data/16892)|<details><summary>More info</summary><br>Natural Resources stores data and maps of Canada for various environmental variables. There is substantial overlap with Statistics Canada but more datasets relating to industry effects on the environment, Nature, Parks, and more.</details>
+|[**SHRUG (compilation of India datasets)**](https://www.devdatalab.org/shrug)|details><summary>More info</summary><br>Dozens of datasets that cover 500,000 villages in India and 8000 towns for over 25 years. Data variables are predominately socioeconomic data.</details>
+
 |[**Data for Good from Meta**](https://dataforgood.facebook.com/)|<details><summary>More info</summary><br>Meta (Facebook) data that can be used to track populations, mobility, connections, electrical and network coverage, economic poverty, business trends, other information collected by Meta. The data for climate conversations and CrowdTangle can be used to analyze public discussion on climate change, environmentalism, and economics.</details>|
 
 
@@ -43,7 +45,6 @@ This database consists of national living standards and health surveys, includin
 - [**USAID: Demographic and Health Surveys (DHS)**](http://dhsprogram.com/Data/)
 This is a database of survey data by country. The surveys are based on a set of model questionnaires, but are modified for each country and therefore are not identical. A description of this data is available [**here**](https://academic.oup.com/ije/article/41/6/1602/747345)
 - [**IHSN Household Survey Data**](http://catalog.ihsn.org/index.php/catalog#_r=1579063770420&collection=&country=&dtype=&from=1890&page=1&ps=&sid=&sk=Climate&sort_by=rank&sort_order=desc&to=2019&topic=&view=s)
-- [**SHRUG (compilation of India datasets)**](http://www.dartmouth.edu/~novosad/data.html)
 
 ## Agriculture
 
@@ -58,6 +59,8 @@ This database provides population data and projections for each country from 195
 This database consists of productions and trade data in terms of price and quantity by country for 1950–2012. FishStat allows for multiple species and commodity grouping schemes to facilitate matching across data sources. It should be noted though that there is not complete consistency between the production by source and production and trade data sets.
 - [**Eurostat Agricultural Data**](https://ec.europa.eu/eurostat/web/agriculture/data/database)
 This database contains agricultural production, agricultural environmental accounts, and economic accounts for EU nations.
+- [**Crop layers**](https://nasaharvest.org/news/twenty-years-historical-us-midwestern-corn-and-soybean-information-mapped-using-satellite-data)
+
 
 ## Food
 
@@ -119,9 +122,6 @@ Database with subnational estimates of child malnutrition (prevalence for stunti
 - [**World Health Organization (WHO): Mortality Database**](http://www.who.int/healthinfo/mortality_data/en/)
 The WHO Mortality Database is a compilation of mortality data by age, sex and cause of death, as reported annually by Member States from their civil registration systems.
 
-## Agriculture
-
-- [**Crop layers**](https://nasaharvest.org/news/twenty-years-historical-us-midwestern-corn-and-soybean-information-mapped-using-satellite-data)
 
 ## Water
 
