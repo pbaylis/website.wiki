@@ -104,7 +104,7 @@ TODOs
   |Site | Information |
   |------|------|
   |[Canada National Long-term Water Quality Monitoring Data](https://open.canada.ca/data/en/dataset/67b44816-9764-4609-ace1-68dc1764e9ea)|<details><summary>More info</summary><br> </details>| 
-  |USGS [Water Quality Data](https://water.usgs.gov/owq/data.html)|<details><summary>More info</summary><br> </details>|
+  |[USGS Water Quality Data](https://water.usgs.gov/owq/data.html)|<details><summary>More info</summary><br> </details>|
 
 ### Natural disasters
 
@@ -114,7 +114,7 @@ TODOs
   |[HURDAT](https://www.nhc.noaa.gov/data/)|<details><summary>More info</summary><br> Hurricanes </details>| 
   |[DESINVENTAR - Disaster Inventory System](https://www.desinventar.net/)|<details><summary>More info</summary><br> </details>|
   |[NRCAN - Earthquakes](https://earthquakescanada.nrcan.gc.ca/stndon/NEDB-BNDS/index-en.php)|<details><summary>More info</summary><br> </details>|
-  |[USGS - Earthquakes] (https://www.usgs.gov/programs/earthquake-hazards/data)|<details><summary>More info</summary><br> </details>|
+  |[USGS - Earthquakes](https://www.usgs.gov/programs/earthquake-hazards/data)|<details><summary>More info</summary><br> </details>|
   |[NSEEE - Climate Change Belief](http://closup.umich.edu/national-surveys-on-energy-and-environment)|<details><summary>More info</summary><br> </details>|
  
 ## Resources
