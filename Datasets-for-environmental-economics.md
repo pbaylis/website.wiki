@@ -86,11 +86,12 @@ TODOs
   |[Berkeley Earth weather data](http://berkeleyearth.org/data/)|<details><summary>More info</summary><br> </details>|
   |[WorldClim](https://www.worldclim.org/)|<details><summary>More info</summary><br>Global climate layers (gridded climate data) with a spatial resolution of about 1 km. </details>| 
   |[Pangeo weather and climate data](https://mldata.pangeo.io/#)|<details><summary>More info</summary><br>A mix of processed and raw files, includes historical (gridded) data and projections. </details>| 
-
+<br>
 ###Pollution
-
+<br>
  - Air pollution
-  |Site | Information |
+
+  |Site | Information|
   |------|------|
   |BC [Air Quality Data](https://www2.gov.bc.ca/gov/content/environment/air-land-water/air/air-quality/current-air-quality-data)|<details><summary>More info</summary><br> </details>|
   |US EPA [Air Quality Data](https://www.epa.gov/outdoor-air-quality-data)|<details><summary>More info</summary><br> </details>|
@@ -99,6 +100,7 @@ TODOs
   |London Air Quality Data [LAEI](https://data.london.gov.uk/air-quality/)|<details><summary>More info</summary><br> </details>|
 
  - Water pollution
+
   |Site | Information |
   |------|------|
   |[Canada National Long-term Water Quality Monitoring Data](https://open.canada.ca/data/en/dataset/67b44816-9764-4609-ace1-68dc1764e9ea)|<details><summary>More info</summary><br> </details>| 
