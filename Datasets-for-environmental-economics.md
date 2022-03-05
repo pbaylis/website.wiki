@@ -13,8 +13,12 @@ TODOs
 
 ## Sources to draw from
 
-- [Geographic Information System](https://gis.ucar.edu/data/socioeconomic)
-- <a href = "https://gis.ucar.edu/data/socioeconomic" target = "_blank">Geographic Information System</a>
+- [**Geographic Information System**](https://gis.ucar.edu/data/socioeconomic)
+<details>
+<summary>More Information</summary>
+<br>
+Locating spatial data and information available through Internet servers or GIS data clearinghouses. Data include Climate Change Scenarios, Extreme Heat Climate maps, and other Climate data. The website also has useful tutorials on learning how GIS works.
+</details>
 - https://www.epa.gov/environmental-economics/environmental-economic-resources
 - https://earthdata.nasa.gov/learn/pathfinders/covid-19/environmental-impacts
 - https://edg.epa.gov/metadata/catalog/main/home.page
