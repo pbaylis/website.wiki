@@ -98,6 +98,7 @@ TODOs
   |US EPA [Air Markets Program Data](https://ampd.epa.gov/ampd/)|<details><summary>More info</summary><br> </details>|
   |EU EEA [Air Pollution Data](https://www.eea.europa.eu/themes/air/explore-air-pollution-data)|<details><summary>More info</summary><br> </details>|
   |London Air Quality Data [LAEI](https://data.london.gov.uk/air-quality/)|<details><summary>More info</summary><br> </details>|
+  |ProPublic Industrial Air Pollution Data [RSEI](https://www.propublica.org/article/were-releasing-the-data-behind-our-toxic-air-analysis)| | 
 
  - Water pollution
 
