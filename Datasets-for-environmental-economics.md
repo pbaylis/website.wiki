@@ -45,7 +45,7 @@ TODOs
 |----| ------|
 |[**The World Bank: Central Microdata Catalog**](http://microdata.worldbank.org/index.php/catalog/central)|<details><summary>More info</summary><br>This database consists of national living standards and health surveys, including access to the surveys used.</details>|
 |[**USAID: Demographic and Health Surveys (DHS)**](http://dhsprogram.com/Data/)|<details><summary>More info</summary><br> This is a database of survey data by country. The surveys are based on a set of model questionnaires, but are modified for each country and therefore are not identical. A description of this data is available [**here**](https://academic.oup.com/ije/article/41/6/1602/747345)</details>|
-|[**IHSN Household Survey Data**](http://catalog.ihsn.org/index.php/catalog#_r=1579063770420&collection=&country=&dtype=&from=1890&page=1&ps=&sid=&sk=Climate&sort_by=rank&sort_order=desc&to=2019&topic=&view=s)|<details><summary>More info</summary><br> </details>|
+|[**IHSN Household Survey Data**](http://catalog.ihsn.org/index.php/catalog#_r=1579063770420&collection=&country=&dtype=&from=1890&page=1&ps=&sid=&sk=Climate&sort_by=rank&sort_order=desc&to=2019&topic=&view=s)|<details><summary>More info</summary><br> 9051 datsets from the International Household Survey Network with data for most countries in the world. Datasets include census information, agriculture, energy use, pesticide use, household consumption, and much more. If you are looking for data in a developing country then IHSN is a good place to start.</details>|
 
 ## Agriculture
 
@@ -80,10 +80,10 @@ TODOs
 
   |Site | Information |
   |------|------|
-  |Climate Canada [Historical Climate Data](http://climate.weather.gc.ca/)|<details><summary>More info</summary><br> </details>|
-  |US NOAA [Climate Data Online](http://www.ncdc.noaa.gov/cdo-web)|<details><summary>More info</summary><br> </details>|
-  |Princeton [gridded weather data](http://hydrology.princeton.edu/data.pgf.php)|<details><summary>More info</summary><br>(1948-2008) </details>| 
-  |[Berkeley Earth weather data](http://berkeleyearth.org/data/)|<details><summary>More info</summary><br> </details>|
+  |Climate Canada [Historical Climate Data](http://climate.weather.gc.ca/)|<details><summary>More info</summary><br> Data for Canadian weather from 1840 to 2022. Data is available at the Provincial level by weather station. Monthly normals, averages, and extremes are available from 1940 to 2010.  </details>|
+  |US NOAA [Climate Data Online](http://www.ncdc.noaa.gov/cdo-web)|<details><summary>More info</summary><br>U.S. local (land based) and global (coastal, oceanographic, geophysical, and climate) data for normals, temperature, precipitation. Data is available from 1901 to 2022 for many datasets.</details>|
+  |Princeton [gridded weather data](http://hydrology.princeton.edu/data.pgf.php)|<details><summary>More info</summary><br>This dataset provides near-surface meteorological data for driving land surface models and other terrestrial modeling systems. It blends reanalysis data with observations and disaggregates in time and space. The dataset is currently available at 1.0 degree (plus 0.5 and 0.25 degree), 3-hourly (plus daily and monthly) resolution globally for 1948-2008. Experimental updates include a 1901-2012 version (that will become V2), real-time updates, higher resolution versions for Africa (that assimilates all available gauge data) and future climate projections based on bias-corrected climate model output. </details>| 
+  |[Berkeley Earth weather data](http://berkeleyearth.org/data/)|<details><summary>More info</summary><br>The datasets presented here have been divided into three categories: Output data, Source data, and Intermediate data. Data is available from 1750 for monthly land, 1833 for high and low temperature, and 1850 for monthly land+ ocean. </details>|
   |[WorldClim](https://www.worldclim.org/)|<details><summary>More info</summary><br>Global climate layers (gridded climate data) with a spatial resolution of about 1 km. </details>| 
   |[Pangeo weather and climate data](https://mldata.pangeo.io/#)|<details><summary>More info</summary><br>A mix of processed and raw files, includes historical (gridded) data and projections. </details>| 
 
@@ -93,12 +93,12 @@ TODOs
 
   |Site | Information|
   |------|------|
-  |BC [Air Quality Data](https://www2.gov.bc.ca/gov/content/environment/air-land-water/air/air-quality/current-air-quality-data)|<details><summary>More info</summary><br> </details>|
-  |US EPA [Air Quality Data](https://www.epa.gov/outdoor-air-quality-data)|<details><summary>More info</summary><br> </details>|
-  |US EPA [Air Markets Program Data](https://ampd.epa.gov/ampd/)|<details><summary>More info</summary><br> </details>|
-  |EU EEA [Air Pollution Data](https://www.eea.europa.eu/themes/air/explore-air-pollution-data)|<details><summary>More info</summary><br> </details>|
-  |London Air Quality Data [LAEI](https://data.london.gov.uk/air-quality/)|<details><summary>More info</summary><br> </details>|
-  |ProPublic Industrial Air Pollution Data [RSEI](https://www.propublica.org/article/were-releasing-the-data-behind-our-toxic-air-analysis)| | 
+  |BC [Air Quality Data](https://www2.gov.bc.ca/gov/content/environment/air-land-water/air/air-quality/current-air-quality-data)|<details><summary>More info</summary><br> Air quality and particulate levels from BC monitoring stations across the province. Some datasets are over 2 GB to use and may be difficult or time consuming to open or clean. </details>|
+  |US EPA [Air Quality Data](https://www.epa.gov/outdoor-air-quality-data)|<details><summary>More info</summary><br>Data on particulates, pollution, wind direction, lead and more from 1980. </details>|
+  |US EPA [Air Markets Program Data](https://ampd.epa.gov/ampd/)|<details><summary>More info</summary><br>Emissions data by month, quarter, allowance transactions, allowance holdings, compliance, and SMOKE data from 1995 onwards.</details>|
+  |EU EEA [Air Pollution Data](https://www.eea.europa.eu/themes/air/explore-air-pollution-data)|<details><summary>More info</summary><br>Air quality data from 1969 (very limited), 1976 (somewhat limited) and 1990 (complete) onwards. Filtering by country, city, area, pollution type, year, pollution level are available. There is also a working map viewer (many other sites have them that do not work or barely work).</details>|
+  |London Air Quality Data [LAEI](https://data.london.gov.uk/air-quality/)|<details><summary>More info</summary><br>High quality and very small area data for each London borough's air quality from 2006.  </details>|
+  |ProPublic Industrial Air Pollution Data [RSEI](https://www.propublica.org/article/were-releasing-the-data-behind-our-toxic-air-analysis)|<details><summary>More info</summary><br> 2014-2018 data on hot-spot zones in the US for cancer-causing industrial air pollution. </details> | 
 
  - Water pollution
 
