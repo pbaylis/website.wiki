@@ -104,38 +104,39 @@ TODOs
 
   |Site | Information |
   |------|------|
-  |[Canada National Long-term Water Quality Monitoring Data](https://open.canada.ca/data/en/dataset/67b44816-9764-4609-ace1-68dc1764e9ea)|<details><summary>More info</summary><br> </details>| 
-  |[USGS Water Quality Data](https://water.usgs.gov/owq/data.html)|<details><summary>More info</summary><br> </details>|
+  |[**Canada National Long-term Water Quality Monitoring Data**](https://open.canada.ca/data/en/dataset/67b44816-9764-4609-ace1-68dc1764e9ea)|<details><summary>More info</summary><br>Various major water bodies in Canada pollution data from 2000 onwards. </details>| 
+  |[**USGS Water Quality Data**](https://water.usgs.gov/owq/data.html)|<details><summary>More info</summary><br>Water quality data from 1995 onwards for river, lake, and coastal water pollution and quality data. Data is available through data sets and GIS shapefiles. </details>|
+|[**Freshwater ecosystems explorer**](https://www.sdg661.app/)|<details><summary>More info</summary><br>Global GIS data and time series data for all administrative areas and basins level 6. This dataset tracks all long-term changes in water-related ecosystems. This is an excellent resource. Data is for 1984-2019. </details>|
 
 ### Natural disasters
 
   |Site | Information |
   |------|------|
-  |[EMDAT](https://www.emdat.be/)|<details><summary>More info</summary><br> </details>|
-  |[HURDAT](https://www.nhc.noaa.gov/data/)|<details><summary>More info</summary><br> Hurricanes </details>| 
-  |[DESINVENTAR - Disaster Inventory System](https://www.desinventar.net/)|<details><summary>More info</summary><br> </details>|
-  |[NRCAN - Earthquakes](https://earthquakescanada.nrcan.gc.ca/stndon/NEDB-BNDS/index-en.php)|<details><summary>More info</summary><br> </details>|
-  |[USGS - Earthquakes](https://www.usgs.gov/programs/earthquake-hazards/data)|<details><summary>More info</summary><br> </details>|
-  |[NSEEE - Climate Change Belief](http://closup.umich.edu/national-surveys-on-energy-and-environment)|<details><summary>More info</summary><br> </details>|
+  |[**International Disaster Database (EMDAT)**](https://www.emdat.be/)|<details><summary>More info</summary><br>Geophsyical, Meteorological, Extreme Temperature, Hydrological, Climatological, Biological, Extraterrestrial (Space weather), Industrial accidents, transport accidents.  </details>|
+  |[**Hurricanes (HURDAT)**](https://www.nhc.noaa.gov/data/)|<details><summary>More info</summary><br> Hurricanes and cyclones in the US from 1958 onwards </details>| 
+  |[**Disaster Information Management System (DESINVENTAR)**](https://www.desinventar.net/)|<details><summary>More info</summary><br>The Administration and Data Entry module is a relational and structural database through which the database is fed by filling in predefined fields (space and temporal data, types of events and causes, sources) and by both direct and indirect effects (deaths, houses, infrastructure, economic sectors). The Analysis module allows access to the database by queries that may include relations among the diverse variables of effects, types of events, causes, sites, dates, etc. This module allows at the same time to represent those queries with tables, graphics and thematic maps. Data is mostly for developing countries and has a wide range of periods available depending on the country of interest. </details>|
+  |[**NRCAN - Earthquakes**](https://earthquakescanada.nrcan.gc.ca/stndon/NEDB-BNDS/index-en.php)|<details><summary>More info</summary><br>Earthquakes in Canada from the 16th century onwards </details>|
+  |[**USGS - Earthquakes**](https://www.usgs.gov/programs/earthquake-hazards/data)|<details><summary>More info</summary><br> </details>|
+
+##Beliefs
+|Site | Information|
+|------|-----|
+|[**Inter-university Consortium for Political and Social Research(Open ICPSR)**](https://www.openicpsr.org/openicpsr/project/100167/version/V19/view;jsessionid=878E7D3C00D6B3A4072101B17FAA2A09)|<details><summary>More info</summary><br>Survey data on beliefs from 2008 onwards on Energy and the Environment in the U.S. </details>|
  
 ## Resources
 
-- [The Global Resources Dataset (Mike Denly)](https://mikedenly.com/datasets/global-resources-dataset)
+|Site | Information |
+  |------|------|
+  |[**The Global Resources Dataset (Mike Denly)**](https://mikedenly.com/datasets/global-resources-dataset)|<details><summary>More info</summary><br> </details>|
 
 ## Health
   |Site | Information |
   |------|------|
-  |[**StatCan Health Data**](https://www.canada.ca/en/services/health/data.html)|<details><summary>More info</summary><br> </details>|
-  |[**US HealthData.gov**](https://healthdata.gov/)|<details><summary>More info</summary><br> </details>|
+  |[**StatCan Health Data**](https://www.canada.ca/en/services/health/data.html)|<details><summary>More info</summary><br>Resources on the state of Canadians' health, including statistics, facts, reports and data. Data sets include exposure to chemicals, heavy metals, and other content related to environmental factors. Data is available for a different number of years for different datasets.</details>|
+  |[**US HealthData**](https://healthdata.gov/)|<details><summary>More info</summary><br> Various data sets for health outcomes in the U.S. for a wide variety of health outcomes. Period of data availability ranges by dataset. </details>|
   |[**Institute for Health Metrics and Evaluation (IHME): Global Health Data Exchange (GHDx)**](http://ghdx.healthdata.org/)|<details><summary>More info</summary><br>This data set provides estimates for health and demographic data using Bayesian models which are informed by a range of researcher, government, and NGO data. The estimates include uncertainty and the code generating the estimates is available. Among other estimates, the database contains estimates of deaths by cause (including protein-energy malnutrition, iodine deficiency, iron-deficiency anemia, and other nutritional deficiencies). There is good documentation for the estimates, but one must be careful to know what data went into the models so as not to test an effect when non-independent data were used in the estimate. The article describing the data includes a supplementary file detailing the estimation methods and can be found [**here**](https://www.sciencedirect.com/science/article/pii/S0140673614616822?via%3Dihub). </details>|
  |[**The World Bank: Subnational Malnutrition**](http://databank.worldbank.org/data/reports.aspx?source=subnational-malnutrition-database)|<details><summary>More info</summary><br>Database with subnational estimates of child malnutrition (prevalence for stunting, underweight, overweight, wasting and severe wasting indicators) using available data up to 2012. Data can be accessed using an API. These statistics by quintile are available in the World Bank&#39;s &quot;Health Nutrition and Population Statistics by Wealth Quintile&quot; database. </details>|
  |[**World Health Organization (WHO): Mortality Database**](http://www.who.int/healthinfo/mortality_data/en/)|<details><summary>More info</summary><br>The WHO Mortality Database is a compilation of mortality data by age, sex and cause of death, as reported annually by Member States from their civil registration systems. </details>|
-
-
-
-## Water
-
-- [**Freshwater ecosystems explorer**](https://www.sdg661.app/)
 
 ## Economic
   |Site | Information |
