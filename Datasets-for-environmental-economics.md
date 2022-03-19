@@ -152,14 +152,19 @@ TODOs
 
 ## Political
 
-- [**Database of Political Institituions**](https://www.iadb.org/en/research-and-data/dpi2020) (Cesi Cruz)
-- [**SPID: State policy database**](https://dataverse.harvard.edu/dataverse/spid)
+  |Site | Information |
+  |------|------|
+  |[**Database of Political Institituions (Cesi Cruz)**](https://www.iadb.org/en/research-and-data/dpi2020) |<details><summary>More info</summary><br> </details>|
+  |[**SPID: State policy database**](https://dataverse.harvard.edu/dataverse/spid)|<details><summary>More info</summary><br> </details>|
 
 ## Projections
-- [**The Intergovernmental Panel on Climate Change (IPCC): Climate Change Projection data**](https://www.ipcc-data.org/)
-The IPCC produces several projections for climate change scenarios for socioeconomic data based on different potential scenarios. 
+
+  |Site | Information |
+  |------|------|
+  |[**The Intergovernmental Panel on Climate Change (IPCC): Climate Change Projection data**](https://www.ipcc-data.org/)|<details><summary>More info</summary><br>The IPCC produces several projections for climate change scenarios for socioeconomic data based on different potential scenarios. </details>|
+
 
 # Acknowledgements
 
 This list of datasets was built from many sources around the web, including the following: 
-- [Jessica Gephart](http://www.jessicagephart.com/data--code.html))
+- [Jessica Gephart](http://www.jessicagephart.com/data--code.html)
