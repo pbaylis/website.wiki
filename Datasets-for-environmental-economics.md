@@ -108,6 +108,15 @@ TODOs
   |[**USGS Water Quality Data**](https://water.usgs.gov/owq/data.html)|<details><summary>More info</summary><br>Water quality data from 1995 onwards for river, lake, and coastal water pollution and quality data. Data is available through data sets and GIS shapefiles. </details>|
 |[**Freshwater ecosystems explorer**](https://www.sdg661.app/)|<details><summary>More info</summary><br>Global GIS data and time series data for all administrative areas and basins level 6. This dataset tracks all long-term changes in water-related ecosystems. This is an excellent resource. Data is for 1984-2019. </details>|
 
+### Biodiversity
+
+|Site | Information|
+|------|-----|
+|[**Global Biodiversity Information Facility**](https://www.gbif.org/)|<details><summary>More info</summary><br>68,121 datasets on biodiversity on Global and local biodiversity.</details>|
+|[** Biological Diversity and Ecological Forecasting Data (NASA)**](https://earthdata.nasa.gov/learn/pathfinders/biodiversity)|<details><summary>More info</summary><br>Forecasts for various climate change, ecological, biodiversity, water quality, green house gases, and other data available in data sets and GIS data.  </details>|
+|[**Migratory Bird (USGS)**](https://www.usgs.gov/centers/patuxent-wildlife-research-center/science/migratory-birds)|<details><summary>More info</summary><br> Data on migratory birds for various years in various regions of the U.S. </details>|
+|[**North American Breeding Bird Survey**](https://www.pwrc.usgs.gov/bbs/)|<details><summary>More info</summary><br> Breeding Bird data for the U.S. and Canada for over 400 bird species from the 1960s onward. </details>|
+
 ### Natural disasters
 
   |Site | Information |
@@ -117,6 +126,9 @@ TODOs
   |[**Disaster Information Management System (DESINVENTAR)**](https://www.desinventar.net/)|<details><summary>More info</summary><br>The Administration and Data Entry module is a relational and structural database through which the database is fed by filling in predefined fields (space and temporal data, types of events and causes, sources) and by both direct and indirect effects (deaths, houses, infrastructure, economic sectors). The Analysis module allows access to the database by queries that may include relations among the diverse variables of effects, types of events, causes, sites, dates, etc. This module allows at the same time to represent those queries with tables, graphics and thematic maps. Data is mostly for developing countries and has a wide range of periods available depending on the country of interest. </details>|
   |[**NRCAN - Earthquakes**](https://earthquakescanada.nrcan.gc.ca/stndon/NEDB-BNDS/index-en.php)|<details><summary>More info</summary><br>Earthquakes in Canada from the 16th century onwards </details>|
   |[**USGS - Earthquakes**](https://www.usgs.gov/programs/earthquake-hazards/data)|<details><summary>More info</summary><br>U.S. earthquake from 1995 onwards and earthquake scenarios. Other data is available. More data may be available elsewhere on US earthquakes.</details>|
+
+
+
 
 ## Beliefs
 |Site | Information|
