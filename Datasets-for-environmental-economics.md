@@ -25,7 +25,7 @@ TODOs
 |[**Statistics Canada**](https://www150.statcan.gc.ca/n1/en/type/data?MM=1)|<details><summary>More info</summary><br>Statistics Canada provides hundreds of datasets on various socioeconomic and environmental datasets. Data can be searched for by geography, frequency, subject, and by survey.|
 |[**Natural Resources Canada**](https://www.nrcan.gc.ca/earth-sciences/geography/atlas-canada/explore-our-data/16892)|<details><summary>More info</summary><br>Natural Resources stores data and maps of Canada for various environmental variables. There is substantial overlap with Statistics Canada but more datasets relating to industry effects on the environment, Nature, Parks, and more.</details>
 |[**SHRUG (compilation of India datasets)**](https://www.devdatalab.org/shrug)|<details><summary>More info</summary><br>Dozens of datasets that cover 500,000 villages in India and 8000 towns for over 25 years. Data variables are predominately socioeconomic data.</details>|
-|[**Data for Good from Meta**](https://dataforgood.facebook.com/)|<details><summary>More info</summary><br>Meta (Facebook) data that can be used to track populations, mobility, connections, electrical and network coverage, economic poverty, business trends, other information collected by Meta. The data for climate conversations and CrowdTangle can be used to analyze public discussion on climate change, environmentalism, and economics.</details>|
+|[**Data for Good from Meta**](https://dataforgood.facebook.com/)|<details><summary>More info</summary><br>Meta (Facebook) data that can be used to track populations, population density, mobility, connections, electrical and network coverage, economic poverty, business trends, other information collected by Meta. The data for climate conversations and CrowdTangle can be used to analyze public discussion on climate change, environmentalism, and economics.</details>|
 
 
 ## Data Catalogs
@@ -116,7 +116,7 @@ TODOs
   |[**Hurricanes (HURDAT)**](https://www.nhc.noaa.gov/data/)|<details><summary>More info</summary><br> Hurricanes and cyclones in the US from 1958 onwards </details>| 
   |[**Disaster Information Management System (DESINVENTAR)**](https://www.desinventar.net/)|<details><summary>More info</summary><br>The Administration and Data Entry module is a relational and structural database through which the database is fed by filling in predefined fields (space and temporal data, types of events and causes, sources) and by both direct and indirect effects (deaths, houses, infrastructure, economic sectors). The Analysis module allows access to the database by queries that may include relations among the diverse variables of effects, types of events, causes, sites, dates, etc. This module allows at the same time to represent those queries with tables, graphics and thematic maps. Data is mostly for developing countries and has a wide range of periods available depending on the country of interest. </details>|
   |[**NRCAN - Earthquakes**](https://earthquakescanada.nrcan.gc.ca/stndon/NEDB-BNDS/index-en.php)|<details><summary>More info</summary><br>Earthquakes in Canada from the 16th century onwards </details>|
-  |[**USGS - Earthquakes**](https://www.usgs.gov/programs/earthquake-hazards/data)|<details><summary>More info</summary><br> </details>|
+  |[**USGS - Earthquakes**](https://www.usgs.gov/programs/earthquake-hazards/data)|<details><summary>More info</summary><br>U.S. earthquake from 1995 onwards and earthquake scenarios. Other data is available. More data may be available elsewhere on US earthquakes.</details>|
 
 ## Beliefs
 |Site | Information|
@@ -127,7 +127,7 @@ TODOs
 
 |Site | Information |
   |------|------|
-  |[**The Global Resources Dataset (Mike Denly)**](https://mikedenly.com/datasets/global-resources-dataset)|<details><summary>More info</summary><br> </details>|
+  |[**The Global Resources Dataset (Mike Denly)**](https://mikedenly.com/datasets/global-resources-dataset)|<details><summary>More info</summary><br>Time-varying, spatial natural resource dataset that covers 197 resources in 116 countries (predominantly developing countries). Data starts in 1988 in some locations.</details>|
 
 ## Health
   |Site | Information |
@@ -141,16 +141,14 @@ TODOs
 ## Economic
   |Site | Information |
   |------|------|
-  |[**IMF Global Economic Data**](https://www.imf.org/en/Data)|<details><summary>More info</summary><br> </details>|
+  |[**IMF Global Economic Data**](https://www.imf.org/en/Data)|<details><summary>More info</summary><br>A huge number of data sets for nearly anything economic related for most countries in the world. </details>|
   |[**United States Department of Labor: Bureau of Labor Statistics**](http://www.bls.gov/data/)|<details><summary>More info</summary><br>This database consists of economic data for the United States, including data on on inflation, prices, and time use. </details>|
   |[**EORA World MRIO](http://worldmrio.com/**)|<details><summary>More info</summary><br>This global supply chain database consists of a multi-region input-output table with matching environmental and social satellite accounts for 190 countries. The database includes over 15,000 sectors for 1990-2015 and a range of environmental indicators, including GHG emissions, air pollution, energy use, water requirements, land occupation and N and P emissions. </details>| 
   |[**The World Bank: Global Consumption Database**](http://datatopics.worldbank.org/consumption/)|<details><summary>More info</summary><br>This database consists of data on household consumption patterns in developing countries based on household surveys. Four levels of consumption are used to segment the market in each country: lowest, low, middle, and higher. They are based on global income distribution data, which rank the global population by income per capita. More details on the data can be found [**here**](http://datatopics.worldbank.org/consumption/detail#datastandardization). </details>|
   |[**Bureau of Economic Analysis**](https://www.bea.gov/data/gdp)|<details><summary>More info</summary><br>This database includes a range of economic data for the US, including GDP, employment by industry, price indices, and international trade. </details>|
   |[**United Nations: COMTRADE**](http://comtrade.un.org/)|<details><summary>More info</summary><br>This data is maintained by the United Nations and consists of reported bilateral trade data (annually and monthly) for commodities (using HS codes). This data is publicly available when accessing a limited number of records. A subscription allows bulk downloads and access to a derived data product produced by CEPII, the [**BACI**](http://www.cepii.fr/cepii/en/bdd_modele/presentation.asp?id=1) trade data. </details>|
-  |[**Data for Good Population Density Maps**](https://dataforgood.facebook.com/dfg/tools/high-resolution-population-density-maps)|<details><summary>More info</summary><br> </details>|
-  |[**Urban Emissions in India**](https://urbanemissions.info/india-air-quality/india-ncap-landcover-classification/)|<details><summary>More info</summary><br> </details>|
-
-- The Commodity Flow Survey (CFS), undertaken through a partnership between the Census Bureau and the Bureau of Transportation Statistics (BTS) is conducted every 5 years  as part of the Economic Census. The CFS produces data on the movement of goods in the United States. It provides information on commodities shipped, their value, weight, and mode of transportation, as well as the origin and destination of shipments of commodities from manufacturing, mining, wholesale, and selected retail and services establishments.
+  |[**Urban Emissions in India**](https://urbanemissions.info/india-air-quality/india-ncap-landcover-classification/)|<details><summary>More info</summary><br>India Landcover classification for Indian cities using data from the European Space Agency. Data from 1992-2020 for 132 non-attainment cities. </details>|
+  |[**The Commodity Flow Survey (CFS)**](https://www.census.gov/programs-surveys/cfs.html)|<details><summary>More info</summary><br>  CFS has undertaken through a partnership between the Census Bureau and the Bureau of Transportation Statistics (BTS) is conducted every 5 years  as part of the Economic Census. The CFS produces data on the movement of goods in the United States. It provides information on commodities shipped, their value, weight, and mode of transportation, as well as the origin and destination of shipments of commodities from manufacturing, mining, wholesale, and selected retail and services establishments.</details>|
 
 ## Political
 
