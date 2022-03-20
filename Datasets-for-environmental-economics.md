@@ -166,8 +166,9 @@ TODOs
 
   |Site | Information |
   |------|------|
-  |[**Database of Political Institituions (Cesi Cruz)**](https://www.iadb.org/en/research-and-data/dpi2020) |<details><summary>More info</summary><br> </details>|
-  |[**SPID: State policy database**](https://dataverse.harvard.edu/dataverse/spid)|<details><summary>More info</summary><br> </details>|
+  |[**Database of Political Institituions (Cesi Cruz)**](https://www.iadb.org/en/research-and-data/dpi2020) |<details><summary>More info</summary><br>Institutional and electoral results data for political economy for 180 countries from 1975-2020  </details>|
+  |[**SPID: State policy database**](https://dataverse.harvard.edu/dataverse/spid)|<details><summary>More info</summary><br>Harvard's Dataverse hosts policy information that diffuses across U.S. states. It contains 4 datasets which have policies from 1691, 1912, or 1960 onwards.   </details>|
+  |[**World Carbon Pricing Database**](https://github.com/g-dolphin/WorldCarbonPricingDatabase?fbclid=IwAR2odk12BTYHPM0mefXI1b5g2GlsG1GkFUCn1tWYT2Ci3UDvWARPJMA4FLo)|<details><summary>More info</summary><br>198 national jurisdictions and 98 sub-national jurisdictions (50 U.S. States, 13 Canadian Provinces and Territiories, Japanese Municipalities, 32 Chinese Provinces and Municipalities from 1990 to 2018.  </details>
 
 ## Projections
 
