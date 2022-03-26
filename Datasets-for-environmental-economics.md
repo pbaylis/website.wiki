@@ -58,7 +58,11 @@ TODOs
 |[**Food and Agriculture Organization (FAO): FAOSTAT**](http://faostat3.fao.org/home/E)|<details><summary>More info</summary><br>This database provides population data and projections for each country from 1950–2100 and food production, food trade, and agriculture-related resource use data for 1961–2014. There is also a suite of food security indices. In order to provide complete spatial and temporal coverage, some data provided is interpolated or modeled. One should pay close attention to the documentation before proceeding with an analysis.</break>
 |[**Food and Agriculture Organization (FAO) Fisheries and Aquaculture Department: FishStatJ**](http://www.fao.org/fishery/statistics/software/fishstatj/en)|<details><summary>More info</summary><br>This database consists of productions and trade data in terms of price and quantity by country for 1950–2012. FishStat allows for multiple species and commodity grouping schemes to facilitate matching across data sources. It should be noted though that there is not complete consistency between the production by source and production and trade data sets.</break>
 |[**Eurostat Agricultural Data**](https://ec.europa.eu/eurostat/web/agriculture/data/database)|<details><summary>More info</summary><br>This database contains agricultural production, agricultural environmental accounts, and economic accounts for EU nations.</details>
-|[**Crop layers**](https://nasaharvest.org/news/twenty-years-historical-us-midwestern-corn-and-soybean-information-mapped-using-satellite-data)|<details><summary>More info</summary><br>Twenty years of satellite data for maize (corn) and soybean crops throughout the Midwestern United States. </details>
+|[**Crop layers**](https://nasaharvest.org/news/twenty-years-historical-us-midwestern-corn-and-soybean-information-mapped-using-satellite-data)|<details><summary>More info</summary><br>Twenty years of satellite data for maize (corn) and soybean crops throughout the Midwestern United States. </details>|
+|[**USDA Agricultural Statistics Service**](https://quickstats.nass.usda.gov/)|<details><summary>More info</summary><br>U.S. agricultural information from 1850 to current with animal & products, crops, demographics, economics, and environmental. Various geographic levels are available depending on the variable of interest.</details>|
+|[**USGS Pesticide National Synthesis Project**](https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/)|<details><summary>More info</summary><br> Estimated pesticide use from 1992 to 2019 at the state-level crop group.</details>|
+|[**USGS Nitrogen and Phosphorus from Fertilizer**](https://pubs.er.usgs.gov/publication/ofr20201153)|<details><summary>More info</summary><br>County-level nitrogen and phosphorus from fertilizer and manure from 1950 to 2017 in conterminous U.S. Estimates are by kilograms of nitrogen and phosphorus.</details>|
+
 
 
 ## Food
@@ -116,6 +120,8 @@ TODOs
 |[**Biological Diversity and Ecological Forecasting Data (NASA)**](https://earthdata.nasa.gov/learn/pathfinders/biodiversity)|<details><summary>More info</summary><br>Forecasts for various climate change, ecological, biodiversity, water quality, green house gases, and other data available in data sets and GIS data.  </details>|
 |[**Migratory Bird (USGS)**](https://www.usgs.gov/centers/patuxent-wildlife-research-center/science/migratory-birds)|<details><summary>More info</summary><br> Data on migratory birds for various years in various regions of the U.S. </details>|
 |[**North American Breeding Bird Survey**](https://www.pwrc.usgs.gov/bbs/)|<details><summary>More info</summary><br> Breeding Bird data for the U.S. and Canada for over 400 bird species from the 1960s onward. </details>|
+|[**Biotime Database**](https://biotime.st-andrews.ac.uk/)|<details><summary>More info</summary><br>Global database of various time series for quantifying and understanding biodiversity change. Diversity in marine, terrestrial, and freshwater realms. There are hundreds of studies and millions of records.</details>|
+
 
 ### Natural disasters
 
