@@ -95,9 +95,9 @@ TODOs
 |[**NOAA Commercial Fisheries Statistics**](https://www.st.nmfs.noaa.gov/commercial-fisheries/)|<details><summary>More info</summary><br>The National Oceanic and Atmospheric Administration (NOAA) maintains US fisheries landings and trade statistics. Additional US trade data is available through the [**US Census data portal**](https://www.census.gov/foreign-trade/index.html).</details>|
 |[**UN Food and Agriculture: Fisheries and Aquaculture**](https://www.fao.org/fishery/en/statistics/collections)|<details><summary>More info</summary><br>Global statistics on aquaculture production, fishing capture, number of fishers, as well as data specific the regions such as Eastern Central Atlantic, Mediterranean, Southeast Atlantic, and others.</details>|
 
-## Environment
 
-### Weather
+
+## Weather
 
   |Site | Information |
   |------|------|
@@ -108,9 +108,7 @@ TODOs
   |[**WorldClim**](https://www.worldclim.org/)|<details><summary>More info</summary><br>Global climate layers (gridded climate data) with a spatial resolution of about 1 km. </details>| 
   |[**Pangeo weather and climate data**](https://mldata.pangeo.io/#)|<details><summary>More info</summary><br>A mix of processed and raw files, includes historical (gridded) data and projections. </details>| 
 
-### Pollution
-
- - Air pollution
+## Air Pollution
 
   |Site | Information|
   |------|------|
@@ -121,7 +119,7 @@ TODOs
   |[**London Air Quality Data (LAEI)**](https://data.london.gov.uk/air-quality/)|<details><summary>More info</summary><br>High quality and very small area data for each London borough's air quality from 2006.  </details>|
   |[**ProPublic Industrial Air Pollution Data (RSEI)**](https://www.propublica.org/article/were-releasing-the-data-behind-our-toxic-air-analysis)|<details><summary>More info</summary><br> 2014-2018 data on hot-spot zones in the US for cancer-causing industrial air pollution. </details> | 
 
- - Water pollution
+## Water pollution
 
   |Site | Information |
   |------|------|
@@ -133,7 +131,7 @@ TODOs
   |[**Eutrophication & Hypoxia Map Data Set**](https://www.wri.org/data/eutrophication-hypoxia-map-data-set)|<details><summary>More info</summary><br> 762 coastal areas impacted by eutrophication and/or hypoxia. Data is global and spans many decades depending on the country and site.</details>|
 
 
-### Biodiversity
+## Biodiversity
 
 |Site | Information|
 |------|-----|
@@ -143,8 +141,7 @@ TODOs
 |[**North American Breeding Bird Survey**](https://www.pwrc.usgs.gov/bbs/)|<details><summary>More info</summary><br> Breeding Bird data for the U.S. and Canada for over 400 bird species from the 1960s onward. </details>|
 |[**Biotime Database**](https://biotime.st-andrews.ac.uk/)|<details><summary>More info</summary><br>Global database of various time series for quantifying and understanding biodiversity change. Diversity in marine, terrestrial, and freshwater realms. There are hundreds of studies and millions of records.</details>|
 
-
-### Natural disasters
+## Natural disasters
 
   |Site | Information |
   |------|------|
@@ -154,10 +151,8 @@ TODOs
   |[**NRCAN - Earthquakes**](https://earthquakescanada.nrcan.gc.ca/stndon/NEDB-BNDS/index-en.php)|<details><summary>More info</summary><br>Earthquakes in Canada from the 16th century onwards </details>|
   |[**USGS - Earthquakes**](https://www.usgs.gov/programs/earthquake-hazards/data)|<details><summary>More info</summary><br>U.S. earthquake from 1995 onwards and earthquake scenarios. Other data is available. More data may be available elsewhere on US earthquakes.</details>|
 
-
-
-
 ## Beliefs
+
 |Site | Information|
 |------|-----|
 |[**Inter-university Consortium for Political and Social Research(Open ICPSR)**](https://www.openicpsr.org/openicpsr/project/100167/version/V19/view;jsessionid=878E7D3C00D6B3A4072101B17FAA2A09)|<details><summary>More info</summary><br>Survey data on beliefs from 2008 onwards on Energy and the Environment in the U.S. </details>|
@@ -169,6 +164,7 @@ TODOs
   |[**The Global Resources Dataset (Mike Denly)**](https://mikedenly.com/datasets/global-resources-dataset)|<details><summary>More info</summary><br>Time-varying, spatial natural resource dataset that covers 197 resources in 116 countries (predominantly developing countries). Data starts in 1988 in some locations.</details>|
 
 ## Health
+
   |Site | Information |
   |------|------|
   |[**StatCan Health Data**](https://www.canada.ca/en/services/health/data.html)|<details><summary>More info</summary><br>Resources on the state of Canadians' health, including statistics, facts, reports and data. Data sets include exposure to chemicals, heavy metals, and other content related to environmental factors. Data is available for a different number of years for different datasets.</details>|
@@ -178,6 +174,7 @@ TODOs
  |[**World Health Organization (WHO): Mortality Database**](http://www.who.int/healthinfo/mortality_data/en/)|<details><summary>More info</summary><br>The WHO Mortality Database is a compilation of mortality data by age, sex and cause of death, as reported annually by Member States from their civil registration systems. </details>|
 
 ## Economic
+
   |Site | Information |
   |------|------|
   |[**IMF Global Economic Data**](https://www.imf.org/en/Data)|<details><summary>More info</summary><br>A huge number of data sets for nearly anything economic related for most countries in the world. </details>|
@@ -203,8 +200,7 @@ TODOs
   |------|------|
   |[**The Intergovernmental Panel on Climate Change (IPCC): Climate Change Projection data**](https://www.ipcc-data.org/)|<details><summary>More info</summary><br>The IPCC produces several projections for climate change scenarios for socioeconomic data based on different potential scenarios. </details>|
 
-
-# Acknowledgements
+### Acknowledgements
 
 This list of datasets was built from many sources around the web, including the following: 
 - [Jessica Gephart](http://www.jessicagephart.com/data--code.html)
