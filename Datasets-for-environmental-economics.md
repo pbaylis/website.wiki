@@ -73,7 +73,7 @@ TODOs
 |[**Canada National Forestry Database**](http://nfdp.ccfm.org/en/index.php)|<details><summary>More info</summary><br>The forestry database has information on harvests, replanting, fires, forest insects, pest control, revenue, stock of wood. Data is available at the national and provincial level and is available for varying years depending on the dataset (usually 1990-2019). </details>|
 |[**USDA Forest Service**](https://data.fs.usda.gov/geodata/edw/datasets.php)|<details><summary>More info</summary><br>Hundreds of datasets for a wide variety of variables available for different years. They have raster data, data sets, and models.</details>|
 
-http://nfdp.ccfm.org/en/index.php
+
 ## Food
 |Site | Information |
 |----| ------|
