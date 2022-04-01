@@ -85,7 +85,7 @@ TODOs
 |----| ------|
 |[**Our World in Data Electricity Generation**](https://ourworldindata.org/grapher/electricity-generation)|<details><summary>More info</summary><br>Data from 1985 to 2021 on country and continent energy production for every country in the world. Our World in Data also has the cost of renewable energy, renewable energy by country, renewable energy produced by source, and many other data sets on energy. </details>|
 |[**U.S. Energy Information Administration (EIA)**](https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php#:~:text=Most%20electricity%20is%20generated%20with,wind%20turbines%2C%20and%20solar%20photovoltaics.)|<details><summary>More info</summary><br>U.S. electricity generation data by source from 1950 to 2020. </details>|
-|[** Hourly Electric Grid Monitor (EIA)**](https://www.eia.gov/electricity/gridmonitor/dashboard/daily_generation_mix/US48/US48)|<details><summary>More info</summary><br> Hourly electricity production data for each state by electricity source. Data is available from 2018-2022.</details>|
+|[**Hourly Electric Grid Monitor (EIA) **](https://www.eia.gov/electricity/gridmonitor/dashboard/daily_generation_mix/US48/US48)|<details><summary>More info</summary><br> Hourly electricity production data for each state by electricity source. Data is available from 2018-2022.</details>|
 
 
 ## Oceans
