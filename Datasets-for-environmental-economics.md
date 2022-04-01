@@ -72,7 +72,8 @@ TODOs
 |----| ------|
 |[**Canada National Forestry Database**](http://nfdp.ccfm.org/en/index.php)|<details><summary>More info</summary><br>The forestry database has information on harvests, replanting, fires, forest insects, pest control, revenue, stock of wood. Data is available at the national and provincial level and is available for varying years depending on the dataset (usually 1990-2019). </details>|
 |[**USDA Forest Service**](https://data.fs.usda.gov/geodata/edw/datasets.php)|<details><summary>More info</summary><br>Hundreds of datasets for a wide variety of variables available for different years. They have raster data, data sets, and models.</details>|
-
+|[**Global Forest Watch**](https://www.globalforestwatch.org/dashboards/global/)|<details><summary>More info</summary><br>Data for global and national level statistics of forest cover, land cover, forest change, fires, and climate for every country. Data is from 2001 onwards. </details>|
+|[**Brazil Forestry data**](https://www.ibge.gov.br/en/statistics/economic/agriculture-forestry-and-fishing/18374-forestry-activities.html?=&t=o-que-e)|<details><summary>More info</summary><br>Data sets are posted by year and each file contains the forestry information for each state. Data is from 2000 to 2016 with additional information from 1992.</details>|
 
 ## Food
 |Site | Information |
