@@ -66,7 +66,6 @@ TODOs
 |[**USGS Pesticide National Synthesis Project**](https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/)|<details><summary>More info</summary><br> Estimated pesticide use from 1992 to 2019 at the state-level crop group.</details>|
 |[**USGS Nitrogen and Phosphorus from Fertilizer**](https://pubs.er.usgs.gov/publication/ofr20201153)|<details><summary>More info</summary><br>County-level nitrogen and phosphorus from fertilizer and manure from 1950 to 2017 in conterminous U.S. Estimates are by kilograms of nitrogen and phosphorus.</details>|
 
-
 ## Forestry 
 |Site | Information |
 |----| ------|
@@ -80,6 +79,14 @@ TODOs
 |----| ------|
 |[**USDA Food Availability Data System**](https://www.ers.usda.gov/data-products/food-availability-per-capita-data-system/)|<details><summary>More info</summary><br>This data system contains the food availability data through 2015, the loss-adjusted food availability data through 2015, and the nutrient availability data through 2010. The 2015 data contains estimates for over 200 commodities.</details>|
 |[**Tufts&#39; Global Dietary Database (GDD)**](https://www.globaldietarydatabase.org/the-global-dietary-database-measuring-diet-worldwide.html)|<details><summary>More info</summary><br>This database compiles global information on food and nutrition consumption levels.</details>|
+
+## Energy
+|Site | Information |
+|----| ------|
+|[**Our World in Data Electricity Generation**](https://ourworldindata.org/grapher/electricity-generation)|<details><summary>More info</summary><br>Data from 1985 to 2021 on country and continent energy production for every country in the world. Our World in Data also has the cost of renewable energy, renewable energy by country, renewable energy produced by source, and many other data sets on energy. </details>|
+|[**U.S. Energy Information Administration (EIA)**](https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php#:~:text=Most%20electricity%20is%20generated%20with,wind%20turbines%2C%20and%20solar%20photovoltaics.)|<details><summary>More info</summary><br>U.S. electricity generation data by source from 1950 to 2020. </details>|
+|[** Hourly Electric Grid Monitor (EIA)**](https://www.eia.gov/electricity/gridmonitor/dashboard/daily_generation_mix/US48/US48)|<details><summary>More info</summary><br> Hourly electricity production data for each state by electricity source. Data is available from 2018-2022.</details>|
+
 
 ## Oceans
 |Site | Information |
