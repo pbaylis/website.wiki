@@ -164,6 +164,12 @@ TODOs
   |------|------|
   |[**The Global Resources Dataset (Mike Denly)**](https://mikedenly.com/datasets/global-resources-dataset)|<details><summary>More info</summary><br>Time-varying, spatial natural resource dataset that covers 197 resources in 116 countries (predominantly developing countries). Data starts in 1988 in some locations.</details>|
 
+## Waste
+
+|Site | Information |
+  |------|------|
+  |[**EPA Facts and Figures on Materials, Wastes and Recycling**](https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/studies-summary-tables-and-data-related)|<details><summary>More info</summary><br>Reports on Waste, recycling, composting, food waste, landfills, electronic waste, and others at the state or county level depending on the dataset and from 1960-2018 depending on the variable.</details>|
+
 ## Health
 
   |Site | Information |
@@ -200,6 +206,7 @@ TODOs
   |Site | Information |
   |------|------|
   |[**The Intergovernmental Panel on Climate Change (IPCC): Climate Change Projection data**](https://www.ipcc-data.org/)|<details><summary>More info</summary><br>The IPCC produces several projections for climate change scenarios for socioeconomic data based on different potential scenarios. </details>|
+  |[**Eurostat Waste Statistics**](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Waste_statistics)|<details><summary>More info</summary><br>European country statistics on waste production, waste management, recycling, and management of hazardous waste.</details>|
 
 ### Acknowledgements
 
